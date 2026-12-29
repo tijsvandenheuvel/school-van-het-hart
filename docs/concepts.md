@@ -1,6 +1,6 @@
 # De twaalf cirkels van het hart
 
-Werkversie v0.5.10. [Verhaal van het Hart](hart.md) · [Visietekst](visietekst.md)
+Werkversie v0.5.31. [Verhaal van het Hart](hart.md) · [Visietekst](visietekst.md)
 
 ### 1. Waarom?
 

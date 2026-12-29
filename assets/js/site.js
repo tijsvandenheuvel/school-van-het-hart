@@ -176,7 +176,10 @@
   }
 
   // De cirkels worden rechtstreeks uit hun redactionele bron gelezen.
-  const response = await fetchContent('./docs/concepts.md', { cache: 'no-store' });
+  const [response, versions] = await Promise.all([
+    fetchContent('./docs/concepts.md', { cache: 'no-store' }),
+    fetchContent('./docs/leesversies.json').then(r=>r.json())
+  ]);
   if (!response.ok) throw new Error('Cirkelteksten ontbreken');
   const concepts = (await response.text()).replace(/\r/g, '').split(/^### \d+\. /m).slice(1).map((part, i) => {
     const [intro, ...parts] = part.trim().split(/^#### /m);
@@ -332,7 +335,7 @@
     const button = document.createElement('button');
     button.className = `token ${item.group}`;
     button.textContent = item.title;
-    button.setAttribute('aria-label', item.title + ', cirkel ' + (index + 1) + ' van 12, ' + (index < 6 ? 'wat' : 'hoe'));
+    button.setAttribute('aria-label', item.title + ', cirkel ' + (index + 1) + ' van 12');
     button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog');
     button.addEventListener('click', () => openConceptModal(item, button));
@@ -624,7 +627,9 @@
     page.dataset.frameEnabled = enabled ? 'true' : 'false';
     frameToggle.classList.toggle('active', enabled);
     frameToggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-    frameToggle.setAttribute('aria-label', enabled ? 'Verberg ornamentale kader' : 'Toon ornamentale kader');
+    const label = enabled ? 'Kader verbergen' : 'Kader tonen';
+    document.getElementById('frameLabel').textContent = label;
+    frameToggle.setAttribute('aria-label',label);
     frameToggle.title = enabled ? 'Verberg ornamentale kader' : 'Toon ornamentale kader';
     try {
       window.localStorage.setItem('svhh-frame-enabled', enabled ? 'true' : 'false');
@@ -2953,7 +2958,7 @@
     return shell;
   }
 
-  // Nummers volgen de uren op de klok.
+  // Cirkel 1 staat op één uur, cirkel 12 bovenaan.
   const circleGuide = [
     { words: ['vervreemding', 'totale-revisie'] },
     { words: ['school', 'perspectief', 'angles', 'angels', 'innerlijke-autoriteit', 'bereidheid', 'meerwaarde', 'eenheid'] },
@@ -3004,9 +3009,53 @@
     return nav;
   }
 
+  let readingMode = 'brief';
   function renderConceptBody(item) {
-    modalBody.replaceChildren();
     const number = concepts.indexOf(item) + 1;
+    const edition = versions[number-1];
+    const modes = document.createElement('div');
+    modes.className = 'reading-modes';
+    modes.setAttribute('role','group');
+    modes.setAttribute('aria-label','Leesversie');
+    for (const [mode, label] of [['brief','Kort'], ['original','Stefaan'], ['ai','AI-synthese']]) {
+      const button = document.createElement('button');
+      button.textContent = label;
+      button.dataset.mode = mode;
+      button.setAttribute('aria-pressed',String(mode===readingMode));
+      button.onclick = () => {
+        readingMode = mode;
+        renderConceptBody(item);
+        modalBody.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+        modal.querySelector('.modal-card').scrollTop = 0;
+      };
+      modes.append(button);
+    }
+    modalShort.hidden = true;
+    modalBody.replaceChildren(modes);
+    const copy = document.createElement('section');
+    copy.className = 'edition';
+    modalBody.append(copy);
+    if (readingMode === 'original') {
+      const transcript = document.createElement('p');
+      transcript.className = 'transcript';
+      for (const [i,part] of edition.original.replace(/^## /,'').split('**').entries()) {
+        const node = document.createElement(i%2 ? 'strong' : 'span');
+        node.textContent = part;
+        transcript.append(node);
+      }
+      copy.append(transcript);
+    } else if (readingMode === 'brief') {
+      copy.append(renderMarkdown(edition.brief,{excludeSlug:slugify(item.title),linked:new Set()}));
+    } else {
+      copy.append(renderMarkdown(item.short,{plain:true}));
+      renderLongText(item,number);
+      return;
+    }
+    modalBody.append(circleNavigation([[number===1?12:number-1,'Vorige'],[number===12?1:number+1,'Volgende']]));
+  }
+
+  function renderLongText(item,number) {
+
     const options = { excludeSlug: slugify(item.title), linked: new Set() };
     for (const section of item.sections) {
       const block = document.createElement('section');
@@ -3048,9 +3097,9 @@
     modal.classList.remove(item.group === 'wat' ? 'hoe' : 'wat');
     modal.setAttribute('aria-hidden', 'false');
     modalTitle.textContent = item.title;
-    modalGroup.textContent = (item.group === 'wat' ? 'WAT' : 'HOE') + ' · Cirkel ' + (concepts.indexOf(item) + 1);
+    modalGroup.textContent = 'Cirkel ' + (concepts.indexOf(item) + 1);
     modal.querySelector('.modal-card').scrollTop = 0;
-    modalShort.textContent = item.short;
+    readingMode = 'brief';
     renderConceptBody(item);
     if (!wikiState.loaded && !wikiState.loading) {
       loadWikiData().then(() => {
@@ -3202,6 +3251,7 @@
     updateWikiHistoryButtons();
   }
 
+  let restoringReading = false;
   function watchVersion() {
     const version = defaultVersion;
     const key = 'svhh-reading-position';
@@ -3209,10 +3259,12 @@
       const saved = JSON.parse(sessionStorage.getItem(key) || 'null');
       sessionStorage.removeItem(key);
       if (!saved || saved.version !== version) return;
+      restoringReading = true;
       const token = tokens[saved.index];
       if (token) {
         await loadWikiData();
         openConceptModal(token.item, token.button);
+        if (saved.mode) { readingMode=saved.mode; renderConceptBody(token.item); }
       } else {
         await openVisionModal(document.querySelector('.heart-wrap'));
       }
@@ -3256,7 +3308,7 @@
         if (active) {
           try {
             sessionStorage.setItem(key, JSON.stringify({
-              version: latest,
+              version: latest, mode: readingMode,
               index: active === modal ? concepts.findIndex(item => item.title === modalTitle.textContent) : -1,
               top: active.querySelector('.modal-card').scrollTop,
               expanded: Array.from(active.querySelectorAll('details[open] > summary'), el => el.textContent)
@@ -3325,9 +3377,59 @@
   alphabetDirectoryToggleBtn?.addEventListener('click', () => setAlphabetCircleCollapsed(!alphabetState.circleCollapsed));
   libraryCloseBtn.addEventListener('click', () => closeLibraryModal());
   sourcePreviewCloseBtn.addEventListener('click', () => closeSourcePagePreview());
+  const menuToggle = document.getElementById('menuToggle');
+  const siteMenu = document.getElementById('siteMenu');
+  function setMenu(open) {
+    siteMenu.hidden = !open;
+    menuToggle.setAttribute('aria-expanded',String(open));
+  }
+  menuToggle.onclick = () => setMenu(siteMenu.hidden);
+  siteMenu.addEventListener('click',event=>{
+    const button = event.target.closest('button');
+    if (!button || button===frameToggle) return;
+    setMenu(false);
+    menuToggle.focus();
+  },true);
+  function dismissMenu(event) {
+    if (!siteMenu.hidden && !siteMenu.contains(event.target) && !menuToggle.contains(event.target)) setMenu(false);
+  }
+  document.addEventListener('pointerdown',dismissMenu);
+  document.addEventListener('focusin',dismissMenu);
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && !siteMenu.hidden){
+      setMenu(false);
+      menuToggle.focus();
+      event.stopPropagation();
+    }
+  });
   versionTrigger.addEventListener('click', openChangelogModal);
   document.querySelector('.heart-wrap').addEventListener('click', (event) => openVisionModal(event.currentTarget));
-  homeTrigger.addEventListener('click', openHomeView);
+  const welcome = document.getElementById('welcome');
+  const mini = document.getElementById('mini-orbit');
+  function previewButton(label, title, action) {
+    const button = document.createElement('button');
+    button.textContent = label;
+    button.title = title;
+    button.setAttribute('aria-label',title);
+    button.onclick = () => { welcome.close(); action(); };
+    mini.append(button);
+    return button;
+  }
+  tokens.forEach(({item,button},i)=>{
+    const angle=(i+1)*Math.PI/6;
+    const dot=previewButton(i+1, (i+1)+'. '+item.title,()=>button.click());
+    dot.style.left=(50+41*Math.sin(angle))+'%';
+    dot.style.top=(50-41*Math.cos(angle))+'%';
+  });
+  previewButton('♥','Verhaal van het Hart',()=>document.getElementById('heartStory').click()).id='mini-heart';
+  function introduce(){
+    welcome.showModal();
+    welcome.scrollTop=0;
+  }
+  welcome.querySelector('.close-btn').onclick=()=>welcome.close();
+  document.getElementById('explore').onclick=()=>{welcome.close();document.getElementById('heartStory').focus()};
+  homeTrigger.addEventListener('click',()=>{openHomeView();introduce()});
+  if (!restoringReading && !location.hash) introduce();
   alphabetTrigger.addEventListener('click', (event) => openAlphabetModal({ trigger: event.currentTarget }));
   wikiTrigger.addEventListener('click', (event) => openWordsModal(event.currentTarget));
   libraryTrigger.addEventListener('click', (event) => openLibraryModal({ trigger: event.currentTarget }));

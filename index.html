@@ -164,25 +164,25 @@
     .page-frame-corner.top-left {
       top: calc(var(--page-frame-width) * -1.2);
       left: calc(var(--page-frame-width) * -1.2);
-      background-image: url('./assets/ornament-corner-top-left.svg?v=0.5.10');
+      background-image: url('./assets/ornament-corner-top-left.svg?v=0.5.31');
     }
 
     .page-frame-corner.top-right {
       top: calc(var(--page-frame-width) * -1.2);
       right: calc(var(--page-frame-width) * -1.2);
-      background-image: url('./assets/ornament-corner-top-right.svg?v=0.5.10');
+      background-image: url('./assets/ornament-corner-top-right.svg?v=0.5.31');
     }
 
     .page-frame-corner.bottom-left {
       bottom: calc(var(--page-frame-width) * -1.2);
       left: calc(var(--page-frame-width) * -1.2);
-      background-image: url('./assets/ornament-corner-bottom-left.svg?v=0.5.10');
+      background-image: url('./assets/ornament-corner-bottom-left.svg?v=0.5.31');
     }
 
     .page-frame-corner.bottom-right {
       right: calc(var(--page-frame-width) * -1.2);
       bottom: calc(var(--page-frame-width) * -1.2);
-      background-image: url('./assets/ornament-corner-bottom-right.svg?v=0.5.10');
+      background-image: url('./assets/ornament-corner-bottom-right.svg?v=0.5.31');
     }
 
     .version-note {
@@ -368,7 +368,6 @@
       width: var(--core-width);
       display: grid;
       justify-items: center;
-      gap: 18px;
       text-align: center;
       pointer-events: none;
       transform: translateZ(0);
@@ -405,28 +404,8 @@
       vector-effect: non-scaling-stroke;
     }
 
-    .core-label {
-      display: grid;
-      gap: 6px;
-      justify-items: center;
-      width: 100%;
-    }
 
-    .core-label strong {
-      font-family: var(--font-display);
-      font-size: clamp(1.55rem, 2.35vw, 2.3rem);
-      font-weight: 600;
-      letter-spacing: 0.28em;
-      color: var(--text);
-      text-indent: 0.28em;
-    }
 
-    .core-label span {
-      max-width: 220px;
-      font-size: 0.92rem;
-      line-height: 1.45;
-      color: var(--soft-text);
-    }
 
     .orbit {
       position: absolute;
@@ -834,12 +813,6 @@
       .composition {
         --composition-size: min(820px, calc(100vw - var(--composition-edge-gap) - var(--composition-edge-gap)), calc(100svh - var(--composition-header-safe) - var(--page-frame-inset) - var(--page-frame-inset)));
       }
-      .core-label strong {
-        font-size: clamp(1.32rem, 2.1vw, 1.9rem);
-      }
-      .core-label span {
-        font-size: 0.82rem;
-      }
     }
 
     @media (max-width: 760px) {
@@ -899,18 +872,6 @@
         width: calc(var(--orbit-radius) * 2 + 44px);
         height: calc(var(--orbit-radius) * 2 + 44px);
       }
-      .core-axis {
-        gap: 10px;
-      }
-      .core-label strong {
-        font-size: clamp(1.02rem, 4.4vw, 1.32rem);
-        letter-spacing: 0.18em;
-        text-indent: 0.18em;
-      }
-      .core-label span {
-        max-width: 150px;
-        font-size: 0.66rem;
-      }
       .token:hover,
       .token:focus-visible {
         --token-scale: 1;
@@ -969,20 +930,9 @@
         --composition-size: min(560px, calc(100vw - var(--composition-edge-gap) - var(--composition-edge-gap)), calc(100svh - var(--composition-header-safe) - var(--page-frame-inset) - var(--page-frame-inset)));
         --core-width: min(144px, 48vw);
       }
-      .core-axis {
-        gap: 5px;
-      }
-      .core-label strong {
-        font-size: clamp(0.92rem, 3.9vw, 1.06rem);
-        letter-spacing: 0.14em;
-        text-indent: 0.14em;
-      }
-      .core-label span {
-        display: none;
-      }
     }
   </style>
-  <link rel="stylesheet" href="./assets/css/wiki.css?v=0.5.10" />
+  <link rel="stylesheet" href="./assets/css/wiki.css?v=0.5.31" />
 </head>
 <body>
   <main class="page" aria-label="School van het Hart">
@@ -990,7 +940,7 @@
       <a href="#heartStory">Naar het hart</a>
       <a href="#orbit">Naar de twaalf cirkels</a>
     </nav>
-    <p class="sr-only">Open het hart voor het verhaal. De eerste zes cirkels vertellen wat de school wil zijn. De volgende zes vertellen hoe we samen leren. Sluit een venster met Escape of met de sluitknop.</p>
+    <p class="sr-only">Open het hart voor het verhaal. De twaalf cirkels beginnen op één uur bij Waarom? en volgen de klok. Sluit een venster met Escape of met de sluitknop.</p>
     <div class="page-frame" aria-hidden="true">
       <span class="page-frame-band"></span>
       <span class="page-frame-corner top-left"></span>
@@ -1000,28 +950,30 @@
     </div>
     <div class="page-controls-start">
       <h1 class="site-home-title">
-        <button class="wiki-note home-note" id="homeTrigger" type="button" aria-label="School van het Hart">School van het Hart</button>
+        <button class="wiki-note home-note" id="homeTrigger" aria-haspopup="dialog" title="Introductie en contact" type="button" aria-label="School van het Hart">School van het Hart</button>
       </h1>
+      <button id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="siteMenu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg>
+      </button>
+      <nav id="siteMenu" aria-label="Sitemenu" hidden>
       <button class="wiki-note" id="alphabetTrigger" type="button" aria-label="Open alfabet" aria-haspopup="dialog" aria-controls="alphabetModal">Alfabet</button>
       <button class="wiki-note" id="wikiTrigger" type="button" aria-label="Open woordenschat" aria-haspopup="dialog" aria-controls="wikiModal">Woordenschat</button>
       <button class="wiki-note" id="libraryTrigger" type="button" aria-label="Open bibliotheek" aria-haspopup="dialog" aria-controls="libraryModal">Bibliotheek</button>
       <button class="frame-toggle active" id="frameToggle" type="button" aria-pressed="true" aria-label="Verberg ornamentale kader" title="Verberg ornamentale kader">
-        <span class="frame-toggle-icon" aria-hidden="true"></span>
+        <span class="frame-toggle-icon" aria-hidden="true"></span><span id="frameLabel">Kader verbergen</span>
       </button>
+      <button class="version-note" id="versionTrigger" type="button" aria-label="Open changelog voor v0.5.31" aria-haspopup="dialog" aria-controls="changelogModal">v0.5.31</button>
+      </nav>
     </div>
-    <button class="version-note" id="versionTrigger" type="button" aria-label="Open changelog voor v0.5.10" aria-haspopup="dialog" aria-controls="changelogModal">v0.5.10</button>
     <header class="page-header" aria-hidden="true"></header>
     <div class="composition">
       <svg class="flower-of-life-layer" id="flowerOfLife" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"></svg>
       <section class="orbit" id="orbit" tabindex="-1" aria-label="Concepten rond de kern"></section>
       <div class="orbit-measure" id="orbitMeasure" aria-hidden="true"></div>
 
-      <section class="core-axis" aria-label="WAT, School van het Hart en HOE in de centrale cirkel">
-        <div class="core-label">
-          <strong>WAT</strong>
-          <span>De vormen van het hart</span>
-        </div>
-
+      <div class="core-axis">
         <button class="heart-wrap" id="heartStory" type="button" aria-label="Verhaal van het Hart" aria-haspopup="dialog" aria-controls="visionModal">
           <svg class="heart-svg" viewBox="0 0 360 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <defs>
@@ -1046,15 +998,33 @@
             />
           </svg>
         </button>
-
-        <div class="core-label">
-          <strong>HOE</strong>
-          <span>De praktijken rond de kern</span>
-        </div>
-      </section>
+      </div>
     </div>
   </main>
 
+  <dialog id="welcome" aria-labelledby="welcome-title">
+    <div class="welcome-head">
+      <div><p class="eyebrow">Welkom · werkversie</p><h2 id="welcome-title">School van het Hart</h2></div>
+      <button class="close-btn" type="button" aria-label="Introductie sluiten">×</button>
+    </div>
+    <div class="welcome-body">
+      <section><h3>1. Dit is een werkversie</h3>
+        <p>We zoeken een vaste plek in de natuur waar we permanent kunnen samenkomen om alles aan mekaar te leren wat we nodig hebben om een nieuwe wereld te maken.</p>
+        <p>Dat samenwerken begint nu al. We zoeken nog naar de woorden om onze visie helder te maken. Daarom delen we deze website zoals hij er vandaag uitziet, terwijl we er nog volop aan werken.</p>
+      </section>
+      <section class="welcome-map"><div><h3>2. Begin bij het hart</h3>
+        <p>Klik eerst op het hart. Dat is punt 0, de kern van het verhaal.</p>
+        <p>Klik daarna door naar cirkel 1 en volg de cirkels in volgorde tot en met 12. Elke cirkel bouwt verder op de vorige.</p></div>
+        <div id="mini-orbit" role="group" aria-label="Probeer het hart en de twaalf cirkels"></div>
+      </section>
+      <section><h3>3. Meewerken?</h3>
+        <p>We werken met een klein groepje aan de School van het Hart. Aan de website werken vooral Tijs en Stefaan.</p>
+        <p>Als je ons in dit stadium al wil of kan helpen, stuur ons dan een mail.</p>
+        <p class="contact-note"><a href="mailto:stefdieltjens@yahoo.com">stefdieltjens@yahoo.com</a></p>
+      </section>
+      <button type="button" id="explore">Naar de twaalf cirkels →</button>
+    </div>
+  </dialog>
   <div class="modal" id="modal" aria-hidden="true">
     <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-group">
       <div class="modal-header">
@@ -1234,6 +1204,6 @@
     </article>
   </div>
 
-  <script src="./assets/js/site.js?v=0.5.10"></script>
+  <script src="./assets/js/site.js?v=0.5.31"></script>
 </body>
 </html>
