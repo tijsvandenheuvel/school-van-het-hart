@@ -332,6 +332,7 @@
     const button = document.createElement('button');
     button.className = `token ${item.group}`;
     button.textContent = item.title;
+    button.setAttribute('aria-label', item.title + ', cirkel ' + (index + 1) + ' van 12, ' + (index < 6 ? 'wat' : 'hoe'));
     button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog');
     button.addEventListener('click', () => openConceptModal(item, button));
@@ -523,16 +524,100 @@
     tokenLayoutFrame = requestAnimationFrame(syncTokenLayout);
   }
 
-  function updateBodyScrollLock() {
-    const isOpen = modal.classList.contains('open')
-      || changelogModal.classList.contains('open')
-      || visionModal.classList.contains('open')
-      || wikiModal.classList.contains('open')
-      || alphabetModal.classList.contains('open')
-      || libraryModal.classList.contains('open')
-      || sourcePagePreviewModal.classList.contains('open');
-    document.body.style.overflow = isOpen ? 'hidden' : '';
+  const homePage = document.querySelector('main.page');
+  const layers = [sourcePagePreviewModal, libraryModal, wikiModal, alphabetModal, visionModal, changelogModal, modal];
+  const activeLayer = () => layers.find(layer => layer.classList.contains('open'));
+  let returnTo = homeTrigger;
+
+  function focusReading(container) {
+    const target = container.querySelector('details:not([open]) > summary, h2, h1') || container;
+    if (target.tagName !== 'SUMMARY' && !target.hasAttribute('tabindex')) target.tabIndex = -1;
+    target.focus();
   }
+
+  function updateBodyScrollLock() {
+    const top = activeLayer();
+    if (!homePage.inert && top && homePage.contains(document.activeElement)) {
+      returnTo = document.activeElement;
+      returnTo.blur();
+    }
+    homePage.inert = Boolean(top);
+    homePage.setAttribute('aria-hidden', String(Boolean(top)));
+    for (const layer of layers) {
+      if (layer !== top && layer.contains(document.activeElement)) document.activeElement.blur();
+      layer.inert = layer !== top;
+      layer.setAttribute('aria-hidden', String(layer !== top));
+    }
+    document.body.style.overflow = top ? 'hidden' : '';
+  }
+
+  function dismiss(layer, options, trigger) {
+    if (!layer.classList.contains('open')) return;
+    if (layer.contains(document.activeElement)) document.activeElement.blur();
+    layer.classList.remove('open', 'wat', 'hoe');
+    layer.setAttribute('aria-hidden', 'true');
+    updateBodyScrollLock();
+    if (options.restoreFocus === false) return;
+    const context = activeLayer() || homePage;
+    const target = [trigger, returnTo].find(el => el && context.contains(el) &&
+      !el.closest('[inert]') && el.getClientRects().length && !el.disabled);
+    if (target) target.focus();
+    else if (context === homePage) homeTrigger.focus();
+    else focusReading(context.querySelector('[role="dialog"]'));
+  }
+
+  document.addEventListener('keydown', event => {
+    const layer = activeLayer();
+    if (!layer || event.key !== 'Tab' || event.defaultPrevented) return;
+    const controls = [...layer.querySelectorAll('a[href],button,input,summary,[tabindex]')]
+      .filter(el => el.tabIndex >= 0 && !el.disabled && !el.closest('[inert]') &&
+        el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+    const first = controls[0], last = controls.at(-1);
+    const current = document.activeElement;
+    if (!first) return;
+    const atStart = current === first || (first.compareDocumentPosition(current) & Node.DOCUMENT_POSITION_PRECEDING);
+    const atEnd = current === last || (last.compareDocumentPosition(current) & Node.DOCUMENT_POSITION_FOLLOWING);
+    if (!layer.contains(current) || (event.shiftKey ? atStart : atEnd)) {
+      event.preventDefault();
+      (event.shiftKey ? last : first).focus();
+    }
+  });
+
+  document.querySelectorAll('.quick-links a,.skip-reader').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      const section = document.querySelector(link.hash);
+      if (section === orbit) tokens[0].button.focus();
+      else if (link.classList.contains('skip-reader')) focusReading(section);
+      else section.focus();
+    });
+  });
+
+  function announce(layer, text) {
+    layer.querySelector('[role="status"]').textContent = text;
+  }
+
+  for (const [layer, input, selector] of [
+    [wikiModal, wikiSearchInput, '.wiki-index-entry'],
+    [alphabetModal, alphabetSearchInput, '.alphabet-letter-node'],
+    [libraryModal, librarySearchInput, '.library-source-card']
+  ]) {
+    input.setAttribute('aria-description', 'Druk op Enter om naar het eerste resultaat te gaan.');
+    let timer;
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        const count = layer.querySelectorAll(selector).length;
+        announce(layer, count ? count + (count === 1 ? ' resultaat' : ' resultaten') + '. Druk op Enter om naar het eerste resultaat te gaan.' : 'Geen resultaten.');
+      }, 250);
+    });
+    input.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' || event.isComposing) return;
+      event.preventDefault();
+      layer.querySelector(selector)?.focus();
+    });
+  }
+
 
   function setFrameEnabled(enabled) {
     if (!page || !frameToggle) return;
@@ -1679,6 +1764,7 @@
           const button = document.createElement('button');
           button.type = 'button';
           button.className = `wiki-index-entry${entry.isCanonical ? ' is-canonical' : ''}${wikiState.currentSlug === entry.slug ? ' is-active' : ''}`;
+          if (button.classList.contains('is-active')) button.setAttribute('aria-current', 'true');
           button.addEventListener('click', () => navigateToWikiItem(entry.slug, { pushHistory: true, trigger: button }));
 
           const term = document.createElement('span');
@@ -1717,6 +1803,7 @@
           const button = document.createElement('button');
           button.type = 'button';
           button.className = `wiki-index-entry${entry.isCanonical ? ' is-canonical' : ''}${wikiState.currentSlug === entry.slug ? ' is-active' : ''}`;
+          if (button.classList.contains('is-active')) button.setAttribute('aria-current', 'true');
           button.addEventListener('click', () => navigateToWikiItem(entry.slug, { pushHistory: true, trigger: button }));
 
           const term = document.createElement('span');
@@ -1768,6 +1855,7 @@
         const button = document.createElement('button');
         button.type = 'button';
         button.className = `wiki-index-entry${entry.isCanonical ? ' is-canonical' : ''}${wikiState.currentSlug === entry.slug ? ' is-active' : ''}`;
+        if (button.classList.contains('is-active')) button.setAttribute('aria-current', 'true');
         button.addEventListener('click', () => navigateToWikiItem(entry.slug, { pushHistory: true, trigger: button }));
 
         const term = document.createElement('span');
@@ -1824,6 +1912,7 @@
           const button = document.createElement('button');
           button.type = 'button';
           button.className = `wiki-index-entry${entry.isCanonical ? ' is-canonical' : ''}${wikiState.currentSlug === entry.slug ? ' is-active' : ''}`;
+          if (button.classList.contains('is-active')) button.setAttribute('aria-current', 'true');
           button.addEventListener('click', () => navigateToWikiItem(entry.slug, { pushHistory: true, trigger: button }));
 
           const term = document.createElement('span');
@@ -1903,13 +1992,14 @@
       for (const [key, label] of [['intro', 'Internetverklaring'], ['etymology', 'Etymologie']]) {
         const part = data[key];
         if (!part?.text || !part.source?.url?.startsWith('https://')) continue;
-        const heading = document.createElement('h4');
+        const heading = document.createElement('h3');
         heading.textContent = label;
         const text = document.createElement('p');
         text.textContent = part.text.replace(/^[,; ]+/, '');
         const link = document.createElement('a');
         link.href = part.source.url;
         link.target = '_blank';
+        link.setAttribute('aria-description', 'Opent in een nieuw tabblad');
         link.rel = 'noopener noreferrer';
         link.textContent = [part.source.project, part.source.title].filter(Boolean).join(' · ');
         details.append(heading, text, link);
@@ -2033,6 +2123,7 @@
     renderWikiReader();
     renderWikiIndex();
     updateWikiHistoryButtons();
+    focusReading(wikiItemView);
   }
 
   function goBackInWiki() {
@@ -2042,6 +2133,7 @@
     renderWikiReader();
     renderWikiIndex();
     updateWikiHistoryButtons();
+    focusReading(wikiItemView);
   }
 
   function goForwardInWiki() {
@@ -2051,6 +2143,7 @@
     renderWikiReader();
     renderWikiIndex();
     updateWikiHistoryButtons();
+    focusReading(wikiItemView);
   }
 
   function getWikiItem(slug) {
@@ -2091,6 +2184,7 @@
     const center = document.createElement('div');
     center.className = 'alphabet-circle-center';
     center.textContent = 'ABC';
+    center.setAttribute('aria-hidden', 'true');
     shell.appendChild(center);
 
     if (!letters.length) {
@@ -2108,6 +2202,7 @@
       const button = document.createElement('button');
       button.type = 'button';
       button.className = `alphabet-letter-node${alphabetState.currentSlug === item.slug ? ' is-active' : ''}`;
+      if (button.classList.contains('is-active')) button.setAttribute('aria-current', 'true');
       button.textContent = item.title;
       button.setAttribute('aria-label', `Open letter ${item.title}`);
       button.style.left = `${50 + Math.cos(radians) * radius}%`;
@@ -2198,6 +2293,7 @@
     }
     renderAlphabet();
     alphabetReader.scrollTop = 0;
+    focusReading(alphabetReader);
   }
 
   function openCollectionTarget(target, trigger = document.activeElement) {
@@ -2375,12 +2471,14 @@
       const button = document.createElement('button');
       button.type = 'button';
       button.className = `library-source-card${libraryState.currentSlug === source.slug ? ' is-active' : ''}`;
+      if (button.classList.contains('is-active')) button.setAttribute('aria-current', 'true');
       button.addEventListener('click', () => {
         const shouldResetReaderScroll = libraryState.currentSlug !== source.slug;
         if (shouldResetReaderScroll) libraryState.zoom = 1;
         libraryState.currentSlug = source.slug;
         libraryState.currentPage = source.kind === 'pdf' ? 1 : 1;
         renderLibrary({ resetReaderScroll: shouldResetReaderScroll });
+        focusReading(libraryReader);
       });
 
       const title = document.createElement('span');
@@ -2402,7 +2500,8 @@
     const nextPage = clampPage(source, pageNumber);
     if (nextPage === libraryState.currentPage) return;
     libraryState.currentPage = nextPage;
-    renderLibrary();
+    renderLibrary({resetReaderScroll: true});
+    focusReading(libraryReader);
   }
 
   function updateLibraryToolbarButtons(source) {
@@ -2422,8 +2521,13 @@
   function setLibraryZoom(zoom) {
     const nextZoom = Math.min(libraryZoomMax, Math.max(libraryZoomMin, Number(zoom) || 1));
     if (Math.abs(nextZoom - libraryState.zoom) < 0.001) return;
+    const index = [...libraryPageControls.querySelectorAll('button')].indexOf(document.activeElement);
     libraryState.zoom = nextZoom;
     renderLibrary();
+    const control = libraryPageControls.querySelectorAll('button')[index];
+    if (control && !control.disabled) control.focus();
+    else focusReading(libraryReader);
+    announce(libraryModal, 'Zoom ' + formatLibraryZoom());
   }
 
   function sizeZoomedRotatedPage(frame, image) {
@@ -2445,7 +2549,6 @@
       librarySecondaryToolbar.classList.toggle('is-empty', !hasPageControls);
     }
     if (!hasPageControls) return;
-    let jumpTimer = null;
 
     const previous = document.createElement('button');
     previous.type = 'button';
@@ -2481,7 +2584,6 @@
     jumpControl.appendChild(indicator);
 
     const jumpToInputPage = () => {
-      window.clearTimeout(jumpTimer);
       if (!jumpInput.value.trim()) {
         jumpInput.value = String(libraryState.currentPage);
         return;
@@ -2496,13 +2598,16 @@
 
     jumpInput.addEventListener('input', () => {
       jumpInput.value = jumpInput.value.replace(/\D/g, '');
-      if (!jumpInput.value) return;
-      window.clearTimeout(jumpTimer);
-      jumpTimer = window.setTimeout(jumpToInputPage, 280);
     });
 
-    jumpInput.addEventListener('change', jumpToInputPage);
-    jumpInput.addEventListener('blur', jumpToInputPage);
+    const jump = document.createElement('button');
+    jump.type = 'button';
+    jump.textContent = 'Ga';
+    jump.className = 'library-page-btn library-page-jump-btn';
+    jump.setAttribute('aria-label', 'Ga naar de ingevulde pagina');
+    jump.addEventListener('click', jumpToInputPage);
+    jumpControl.append(jump);
+    jumpInput.setAttribute('aria-description', 'Druk op Enter om naar die pagina te gaan.');
     jumpInput.addEventListener('keydown', (event) => {
       if (event.key === 'Enter') {
         event.preventDefault();
@@ -2520,6 +2625,7 @@
 
     const zoomControls = document.createElement('div');
     zoomControls.className = 'library-zoom-controls';
+    zoomControls.inert = showText;
     zoomControls.setAttribute('role', 'group');
     zoomControls.setAttribute('aria-label', 'Paginazoom');
 
@@ -2573,6 +2679,60 @@
     article.innerHTML = source.articleHtml || '<p>Deze bron kon nog niet als artikel geladen worden.</p>';
     shell.appendChild(article);
     return shell;
+  }
+
+  let bookTexts;
+  let showText = false;
+  function pageText(source, number, preview = false) {
+    const details = disclosure('Tekstversie van pagina ' + number);
+    details.classList.add('book-text');
+    const heading = document.createElement('h2');
+    heading.textContent = source.title + ', pagina ' + number + ' van ' + source.pageCount;
+    const note = document.createElement('p');
+    note.textContent = 'Deze leesversie combineert tekstherkenning en handmatige beschrijvingen. Woorden en leesvolgorde kunnen afwijken. Niet alle illustraties zijn beschreven.';
+    const content = document.createElement('div');
+    content.textContent = 'Tekst wordt geladen…';
+    details.append(heading, note, content);
+    if (!preview) {
+      const nav = document.createElement('nav');
+      nav.setAttribute('aria-label', 'Blader door de tekstversie');
+      for (const step of [-1, 1]) {
+        const target = number + step;
+        if (target < 1 || target > source.pageCount) continue;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'wiki-inline-link';
+        button.textContent = (step < 0 ? 'Vorige pagina' : 'Volgende pagina') + ' (' + target + ')';
+        button.addEventListener('click', () => navigateLibraryPage(source, target));
+        nav.append(button);
+      }
+      details.append(nav);
+    }
+    details.open = showText && !preview;
+    details.addEventListener('toggle', () => {
+      if (!preview && details.isConnected) {
+        showText = details.open;
+        libraryPageControls.querySelector('.library-zoom-controls')?.toggleAttribute('inert', showText);
+      }
+    });
+    bookTexts ||= fetchContent('./assets/library/page-text.json').then(response => {
+      if (!response.ok) throw new Error();
+      return response.json();
+    });
+    bookTexts.then(books => {
+      const text = books[source.slug][number];
+      content.replaceChildren();
+      for (const block of text.split(/\n\s*\n/)) {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = block;
+        content.append(paragraph);
+      }
+    }).catch(() => {
+      bookTexts = null;
+      content.setAttribute('role','alert');
+      content.textContent = 'De tekst kon niet worden geladen. Open de pagina opnieuw om het nog eens te proberen.';
+    });
+    return details;
   }
 
   function renderLibraryPage(source) {
@@ -2643,7 +2803,8 @@
     updateLibraryToolbarButtons(source);
 
     if (source.kind === 'pdf') {
-      libraryReader.appendChild(renderLibraryPage(source));
+      libraryReader.append(pageText(source, libraryState.currentPage), renderLibraryPage(source));
+      announce(libraryModal, source.title + ', pagina ' + libraryState.currentPage + ' van ' + source.pageCount);
       if (options.resetReaderScroll) libraryReader.scrollTop = 0;
       return;
     }
@@ -2656,16 +2817,12 @@
     sourcePreviewBody.replaceChildren();
     sourcePreviewTitle.textContent = source.title;
     sourcePreviewMeta.textContent = `Pagina ${pageNumber} / ${source.pageCount}`;
+    sourcePreviewBody.appendChild(pageText(source, pageNumber, true));
     sourcePreviewBody.appendChild(createLibraryPageImage(source, pageNumber, 'eager'));
   }
 
   function closeLibraryModal(options = {}) {
-    if (document.activeElement instanceof HTMLElement && libraryModal.contains(document.activeElement) && options.restoreFocus !== false) {
-      (lastLibraryTrigger || libraryTrigger).focus();
-    }
-    libraryModal.classList.remove('open');
-    libraryModal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(libraryModal, options, lastLibraryTrigger || libraryTrigger);
   }
 
   async function openLibraryModal(options = {}) {
@@ -2695,7 +2852,8 @@
     libraryModal.setAttribute('aria-hidden', 'false');
     syncCollectionNav('texts');
     updateBodyScrollLock();
-    libraryCloseBtn.focus();
+    if (options.sourceSlug) focusReading(libraryReader);
+    else librarySearchInput.focus();
   }
 
   function getCurrentLibrarySource() {
@@ -2730,12 +2888,7 @@
   }
 
   function closeSourcePagePreview(options = {}) {
-    if (document.activeElement instanceof HTMLElement && sourcePagePreviewModal.contains(document.activeElement) && options.restoreFocus !== false) {
-      (lastSourcePreviewTrigger || lastWikiTrigger || wikiTrigger).focus();
-    }
-    sourcePagePreviewModal.classList.remove('open');
-    sourcePagePreviewModal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(sourcePagePreviewModal, options, lastSourcePreviewTrigger);
   }
 
   async function openSourcePagePreview(sourceSlug, pageNumber, trigger = document.activeElement) {
@@ -2752,7 +2905,7 @@
     sourcePagePreviewModal.classList.add('open');
     sourcePagePreviewModal.setAttribute('aria-hidden', 'false');
     updateBodyScrollLock();
-    sourcePreviewOpenBookBtn.focus();
+    focusReading(sourcePagePreviewModal);
   }
 
   function renderWikiSourceContent(item) {
@@ -2782,7 +2935,7 @@
       card.appendChild(heading);
 
       const summary = document.createElement('p');
-      summary.textContent = 'Deze scanbron lees je als vooraf gerenderde pagina-afbeeldingen in de schoolbibliotheek. De OCR blijft beschikbaar voor zoeken en bronverwijzingen.';
+      summary.textContent = 'In de bibliotheek kun je op elke pagina de tekstversie uitklappen. Met de knoppen onder de tekst blader je verder in het boek.';
       card.appendChild(summary);
 
       const button = document.createElement('button');
@@ -2880,12 +3033,7 @@
   }
 
   function closeConceptModal(options = {}) {
-    if (document.activeElement instanceof HTMLElement && modal.contains(document.activeElement) && options.restoreFocus !== false) {
-      (lastConceptTrigger || versionTrigger).focus();
-    }
-    modal.classList.remove('open', 'wat', 'hoe');
-    modal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(modal, options, lastConceptTrigger);
   }
 
   function openConceptModal(item, trigger = document.activeElement) {
@@ -2918,16 +3066,11 @@
       });
     }
     updateBodyScrollLock();
-    closeBtn.focus();
+    focusReading(modal);
   }
 
   function closeChangelogModal(options = {}) {
-    if (document.activeElement instanceof HTMLElement && changelogModal.contains(document.activeElement) && options.restoreFocus !== false) {
-      versionTrigger.focus();
-    }
-    changelogModal.classList.remove('open');
-    changelogModal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(changelogModal, options, versionTrigger);
   }
 
   function openChangelogModal() {
@@ -2956,12 +3099,7 @@
   }
 
   function closeVisionModal(options = {}) {
-    if (document.activeElement instanceof HTMLElement && visionModal.contains(document.activeElement) && options.restoreFocus !== false) {
-      (lastVisionTrigger || homeTrigger).focus();
-    }
-    visionModal.classList.remove('open');
-    visionModal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(visionModal, options, lastVisionTrigger);
   }
 
   async function openVisionModal(trigger = document.activeElement) {
@@ -2975,27 +3113,17 @@
     visionModal.classList.add('open');
     visionModal.setAttribute('aria-hidden', 'false');
     updateBodyScrollLock();
-    closeVisionBtn.focus();
+    focusReading(visionModal);
     renderVisionStatus('Het verhaal wordt geladen…');
     await renderVisionBody();
   }
 
   function closeWikiModal(options = {}) {
-    if (document.activeElement instanceof HTMLElement && wikiModal.contains(document.activeElement) && options.restoreFocus !== false) {
-      (lastWikiTrigger || wikiTrigger).focus();
-    }
-    wikiModal.classList.remove('open');
-    wikiModal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(wikiModal, options, lastWikiTrigger || wikiTrigger);
   }
 
   function closeAlphabetModal(options = {}) {
-    if (document.activeElement instanceof HTMLElement && alphabetModal.contains(document.activeElement) && options.restoreFocus !== false) {
-      (lastAlphabetTrigger || alphabetTrigger).focus();
-    }
-    alphabetModal.classList.remove('open');
-    alphabetModal.setAttribute('aria-hidden', 'true');
-    updateBodyScrollLock();
+    dismiss(alphabetModal, options, lastAlphabetTrigger || alphabetTrigger);
   }
 
   async function openAlphabetModal(options = {}) {
@@ -3021,7 +3149,8 @@
     alphabetModal.setAttribute('aria-hidden', 'false');
     syncCollectionNav('letters');
     updateBodyScrollLock();
-    alphabetCloseBtn.focus();
+    if (options.slug) focusReading(alphabetReader);
+    else alphabetSearchInput.focus();
   }
 
   function openWordsModal(trigger = document.activeElement) {
@@ -3061,7 +3190,8 @@
       updateWikiHistoryButtons();
     }
 
-    wikiCloseBtn.focus();
+    if (options.slug) focusReading(wikiItemView);
+    else wikiSearchInput.focus();
   }
 
   async function initializeWiki() {
@@ -3233,10 +3363,12 @@
     renderWikiIndex();
   });
   alphabetSearchInput?.addEventListener('input', (event) => {
+    setAlphabetCircleCollapsed(false);
     alphabetState.query = event.target.value;
     renderAlphabet();
   });
   librarySearchInput?.addEventListener('input', (event) => {
+    setLibrarySourcesCollapsed(false, { persist: false });
     libraryState.query = event.target.value;
     renderLibrarySourceList();
   });

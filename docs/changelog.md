@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.10 - Lezen met schermlezer en toetsenbord
+
+- Spring rechtstreeks naar het hart, de cirkels of de gekozen tekst. Na het sluiten van een venster keert de focus terug.
+- Zoekresultaten, letters, cirkelnummers en boekpagina’s krijgen gesproken context via de schermlezer.
+- Bij de scans kun je een tekstversie openen. De automatische tekstherkenning bevat nog fouten en beschrijft niet alle illustraties.
+
 ## v0.5.9 - Automatisch de nieuwste versie
 
 - De website controleert bij het openen, bij terugkeer en elke minuut op een nieuwe publicatie.

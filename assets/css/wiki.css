@@ -1643,3 +1643,60 @@
 @media (max-width: 560px) {
   .vision-copy > .reading-notes { padding-inline: 10px; }
 }
+
+/* Snelkoppelingen verschijnen zodra je er met het toetsenbord komt. */
+.sr-only, .quick-links a:not(:focus), .skip-reader:not(:focus) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+.quick-links, .skip-reader { position: absolute; z-index: 100; }
+.quick-links a:focus, .skip-reader:focus {
+  position: fixed;
+  inset: 14px auto auto 14px;
+  padding: .8rem 1rem;
+  background: white;
+  color: #123669;
+  border-radius: .5rem;
+  z-index: 101;
+}
+body :is(button, input, a, summary, [tabindex]):focus-visible {
+  outline: 3px solid #073b85 !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white !important;
+  scroll-margin: 12px;
+}
+.book-text {
+  width: 100%;
+  max-width: 68ch;
+  box-sizing: border-box;
+  margin: 0 auto 1rem;
+  color: #262631;
+  background: white;
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.book-text summary { cursor: pointer; padding: .7rem; }
+.book-text h2 { font-size: 1.25rem; line-height: 1.35; }
+.book-text p { margin-block: 1em; }
+.book-text[open] + .library-page-stage, .book-text[open] + img { display: none; }
+@media (forced-colors: active) {
+  body :focus-visible { outline-color: Highlight !important; }
+}
+
+.book-text nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; }
+.library-zoom-controls[inert] { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
