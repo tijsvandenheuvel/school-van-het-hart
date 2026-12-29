@@ -1,4 +1,8 @@
 (async () => {
+  const defaultVersion = document.getElementById('versionTrigger').textContent.trim();
+  const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+  const versioned = path => path + '?v=' + defaultVersion.slice(1);
+  const fetchContent = (path, options) => fetch(versioned(path), options);
   const changelogPath = './docs/changelog.md';
   const visionTextPath = './docs/visietekst.md';
   const wikiIndexPath = './wiki/meta/curated-index.md';
@@ -172,7 +176,7 @@
   }
 
   // De cirkels worden rechtstreeks uit hun redactionele bron gelezen.
-  const response = await fetch('./docs/concepts.md', { cache: 'no-store' });
+  const response = await fetchContent('./docs/concepts.md', { cache: 'no-store' });
   if (!response.ok) throw new Error('Cirkelteksten ontbreken');
   const concepts = (await response.text()).replace(/\r/g, '').split(/^### \d+\. /m).slice(1).map((part, i) => {
     const [intro, ...parts] = part.trim().split(/^#### /m);
@@ -253,7 +257,7 @@
   const sourcePreviewOpenBookBtn = document.getElementById('sourcePreviewOpenBookBtn');
   const sourcePreviewCloseBtn = document.getElementById('sourcePreviewCloseBtn');
 
-  const defaultVersion = versionTrigger.textContent.trim();
+
   const libraryZoomMin = 1;
   const libraryZoomMax = 2.5;
   const libraryZoomStep = 0.25;
@@ -632,7 +636,7 @@
       }
     }
 
-    const publicDataResponse = await fetch(wikiPublicDataPath, { cache: 'no-store' });
+    const publicDataResponse = await fetchContent(wikiPublicDataPath, { cache: 'no-store' });
     if (!publicDataResponse.ok) {
       throw new Error(`HTTP ${publicDataResponse.status} for public wiki data`);
     }
@@ -646,7 +650,7 @@
   }
 
   async function loadCanonicalItemsFromMarkdown() {
-    const indexResponse = await fetch(wikiIndexPath, { cache: 'no-store' });
+    const indexResponse = await fetchContent(wikiIndexPath, { cache: 'no-store' });
     if (!indexResponse.ok) throw new Error(`HTTP ${indexResponse.status}`);
     const titleMarkdown = await indexResponse.text();
     const titles = parseCuratedIndex(titleMarkdown);
@@ -654,7 +658,7 @@
     const settled = await Promise.allSettled(
       titles.map(async (title) => {
         const slug = slugify(title);
-        const response = await fetch(`./wiki/items/${slug}.md`, { cache: 'no-store' });
+        const response = await fetchContent(`./wiki/items/${slug}.md`, { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status} for ${slug}`);
         const markdown = await response.text();
         const parsed = parseFrontmatter(markdown);
@@ -956,16 +960,16 @@
 
   async function loadChangelog() {
     try {
-      const response = await fetch(changelogPath, { cache: 'no-store' });
+      const response = await fetchContent(changelogPath, { cache: 'no-store' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const markdown = await response.text();
       const parsed = parseChangelogMarkdown(markdown);
+      if (parsed.version !== defaultVersion) {
+        renderChangelogStatus('De wijzigingslijst voor deze versie is tijdelijk niet beschikbaar.');
+        return;
+      }
       updateChangelogCount(parsed.entryCount);
       changelogBody.replaceChildren(parsed.fragment);
-      changelogState.version = parsed.version;
-      versionTrigger.textContent = parsed.version;
-      versionTrigger.setAttribute('aria-label', `Open changelog voor ${parsed.version}`);
-      versionTrigger.title = `Open changelog voor ${parsed.version}`;
     } catch (error) {
       updateChangelogCount(0);
       renderChangelogStatus('De changelog kon niet automatisch geladen worden. Werk docs/changelog.md bij en herlaad de pagina.');
@@ -978,7 +982,7 @@
     if (visionState.loaded) return visionState.markdown;
     if (visionState.loading) return visionState.loading;
 
-    visionState.loading = fetch(visionTextPath, { cache: 'no-store' })
+    visionState.loading = fetchContent(visionTextPath, { cache: 'no-store' })
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.text();
@@ -1074,7 +1078,7 @@
     if (libraryState.loaded) return libraryState;
     if (libraryState.loading) return libraryState.loading;
 
-    libraryState.loading = fetch(libraryCatalogPath, { cache: 'no-store' })
+    libraryState.loading = fetchContent(libraryCatalogPath, { cache: 'no-store' })
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json();
@@ -1110,7 +1114,7 @@
 
   function getLibraryPageSrc(source, pageNumber) {
     const page = String(clampPage(source, pageNumber)).padStart(3, '0');
-    return `${source.pageBasePath}/page-${page}.${source.pageExtension || 'webp'}`;
+    return versioned(`${source.pageBasePath}/page-${page}.${source.pageExtension || 'webp'}`);
   }
 
   function getLibraryPageRotation(source, pageNumber) {
@@ -1434,8 +1438,8 @@
         fetchedItems.sort((left, right) => collator.compare(left.title, right.title));
 
         const [sourceCatalogResponse, ignoredTermsResponse] = await Promise.all([
-          fetch(sourceCatalogPath, { cache: 'no-store' }),
-          fetch(ignoredTermsPath, { cache: 'no-store' })
+          fetchContent(sourceCatalogPath, { cache: 'no-store' }),
+          fetchContent(ignoredTermsPath, { cache: 'no-store' })
         ]);
         let sourceEntries = [];
         if (sourceCatalogResponse.ok) {
@@ -1889,7 +1893,7 @@
   async function appendDictionaryContext(details, item) {
     const { slug, title, indexType } = item;
     try {
-      let response = await fetch(`./wiki/generated/external/${encodeURIComponent(slug)}.json`, { cache: 'no-store' });
+      let response = await fetchContent(`./wiki/generated/external/${encodeURIComponent(slug)}.json`, { cache: 'no-store' });
       if (response.status === 404) {
         const query = new URLSearchParams({ slug, title, indexType });
         response = await fetch(`./api/wiki/external?${query}`);
@@ -2309,7 +2313,7 @@
   async function renderVisionBody() {
     try {
       const [response, markdown] = await Promise.all([
-        fetch('./docs/hart.md', { cache: 'no-store' }), loadVisionText(), loadWikiData()
+        fetchContent('./docs/hart.md', { cache: 'no-store' }), loadVisionText(), loadWikiData()
       ]);
       if (!response.ok) throw new Error(response.status);
       const article = document.createElement('div');
@@ -3068,9 +3072,7 @@
     updateWikiHistoryButtons();
   }
 
-  // Alleen voor de lokale statische server. Wacht bij andere viewers tot ze sluiten.
-  function watchLocalVersion() {
-    if (!['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) return;
+  function watchVersion() {
     const version = defaultVersion;
     const key = 'svhh-reading-position';
     async function restore() {
@@ -3104,31 +3106,45 @@
       if (pending || document.hidden) return;
       pending = true;
       try {
-        const response = await fetch('./index.html', { cache: 'no-store' });
+        const probe = local ? './index.html' : './release.json';
+        const response = await fetch(probe + '?check=' + Date.now(), {
+          cache: 'no-store', signal: window.AbortSignal?.timeout?.(10000)
+        });
         if (!response.ok) return;
-        const html = await response.text();
-        const latest = html.match(/id="versionTrigger"[^>]*>(v\d+\.\d+\.\d+)<\/button>/)?.[1];
-        if (!latest || latest === version || document.hidden) return;
+        const latest = local
+          ? (await response.text()).match(/id="versionTrigger"[^>]*>(v\d+\.\d+\.\d+)<\/button>/)?.[1]
+          : (await response.json()).version;
+        if (!/^v\d+\.\d+\.\d+$/.test(latest) || document.hidden) return;
+        const compare = latest.slice(1).localeCompare(version.slice(1), 'en', { numeric: true });
+        if (compare <= 0) return;
+        const url = new URL(location.href);
+        if (url.searchParams.get('v') === latest) return;
+        url.searchParams.set('v', latest);
         if ([wikiModal, alphabetModal, libraryModal, sourcePagePreviewModal].some(view => view.classList.contains('open'))) return;
         const active = document.querySelector('.modal.open');
         if (active && active !== modal && active !== visionModal) return;
         if (active) {
-          sessionStorage.setItem(key, JSON.stringify({
-            version: latest,
-            index: active === modal ? concepts.findIndex(item => item.title === modalTitle.textContent) : -1,
-            top: active.querySelector('.modal-card').scrollTop,
-            expanded: Array.from(active.querySelectorAll('details[open] > summary'), el => el.textContent)
-          }));
+          try {
+            sessionStorage.setItem(key, JSON.stringify({
+              version: latest,
+              index: active === modal ? concepts.findIndex(item => item.title === modalTitle.textContent) : -1,
+              top: active.querySelector('.modal-card').scrollTop,
+              expanded: Array.from(active.querySelectorAll('details[open] > summary'), el => el.textContent)
+            }));
+          } catch { /* Ook zonder opslag bijwerken. */ }
         }
-        location.reload();
+        location.replace(url.href);
       } catch {
-        // De lokale server kan even offline zijn tijdens het bijwerken.
+        // De server kan even offline zijn tijdens het bijwerken.
       } finally {
         pending = false;
       }
     }
     restore().catch(() => {});
-    setInterval(check, 4000);
+    check();
+    setInterval(check, local ? 4000 : 60000);
+    window.addEventListener('pageshow', event => { if (event.persisted) check(); });
+    window.addEventListener('online', check);
     document.addEventListener('visibilitychange', check);
   }
 
@@ -3137,7 +3153,7 @@
   scheduleTokenLayout();
   window.requestAnimationFrame(scheduleTokenLayout);
   window.addEventListener('load', syncTokenLayout, { once: true });
-  watchLocalVersion();
+  watchVersion();
   loadChangelog();
   initializeWiki();
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.9 - Automatisch de nieuwste versie
+
+- De website controleert bij het openen, bij terugkeer en elke minuut op een nieuwe publicatie.
+- Het versienummer hoort bij de geladen pagina. Teksten en beelden krijgen per versie een eigen webadres.
+- Bij een update blijft je leesplek in het hart of een cirkel waar mogelijk bewaard.
+
 ## v0.5.8 - Samen lezen
 
 - De voorbereiding voor de volgende bijeenkomst en het publieke leesgedeelte staan apart.
