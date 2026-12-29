@@ -1,0 +1,43 @@
+{
+  "slug": "samenleven",
+  "title": "Samenleven",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Met anderen het dagelijks leven of een sociale omgeving delen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "samenleven",
+      "url": "https://nl.wiktionary.org/wiki/samenleven"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Samen en leven zijn tot één werkwoord samengegroeid. Samen is al bekend als Oudnederlands saman, in elkaars gezelschap.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "samen",
+      "url": "https://etymologiebank.nl/trefwoord/samen1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "samenleven",
+      "url": "https://nl.wiktionary.org/wiki/samenleven"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "samen",
+      "url": "https://etymologiebank.nl/trefwoord/samen1"
+    }
+  ]
+}

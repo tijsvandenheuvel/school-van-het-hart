@@ -1,0 +1,43 @@
+{
+  "slug": "spel",
+  "title": "Spel",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een activiteit waarin deelnemers iets uitproberen, vaak volgens afgesproken regels en voor hun plezier.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "spel",
+      "url": "https://nl.wiktionary.org/wiki/spel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Spel is een oud Germaans woord. Het Middelnederlands kende het zowel voor vermaak als voor een opvoering. Het werkwoord spelen hoort bij dezelfde familie.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spel",
+      "url": "https://etymologiebank.nl/trefwoord/spel1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "spel",
+      "url": "https://nl.wiktionary.org/wiki/spel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spel",
+      "url": "https://etymologiebank.nl/trefwoord/spel1"
+    }
+  ]
+}

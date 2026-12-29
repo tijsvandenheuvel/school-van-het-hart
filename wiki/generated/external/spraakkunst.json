@@ -1,0 +1,43 @@
+{
+  "slug": "spraakkunst",
+  "title": "Spraakkunst",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De beschrijving van de regels voor woordvormen en zinsbouw in een taal, ook grammatica genoemd.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "spraakkunst",
+      "url": "https://nl.wiktionary.org/wiki/spraakkunst"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Spraakkunst combineert spraak en kunst in de oudere betekenis van een aangeleerde vaardigheid. Het werd een Nederlandse benaming voor grammatica.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spraakkunst",
+      "url": "https://etymologiebank.nl/trefwoord/spraakkunst"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "spraakkunst",
+      "url": "https://nl.wiktionary.org/wiki/spraakkunst"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spraakkunst",
+      "url": "https://etymologiebank.nl/trefwoord/spraakkunst"
+    }
+  ]
+}

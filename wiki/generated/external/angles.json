@@ -1,0 +1,43 @@
+{
+  "slug": "angles",
+  "title": "Angles",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.253043+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het Engelse angle kan een hoek of een gezichtspunt zijn.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "angle",
+      "url": "https://dictionary.cambridge.org/dictionary/english/angle"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Angle in de betekenis hoek gaat via het Frans terug op het Latijnse angulus.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "angle",
+      "url": "https://en.wiktionary.org/wiki/angle"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "angle",
+      "url": "https://dictionary.cambridge.org/dictionary/english/angle"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "angle",
+      "url": "https://en.wiktionary.org/wiki/angle"
+    }
+  ]
+}

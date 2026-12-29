@@ -1,0 +1,43 @@
+{
+  "slug": "taal",
+  "title": "Taal",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een systeem waarmee mensen via klanken, gebaren of geschreven tekens betekenis uitwisselen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "taal",
+      "url": "https://nl.wiktionary.org/wiki/taal"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Middelnederlands tale betekende onder meer gesprek en gesproken of geschreven woorden. De betekenis breidde zich uit tot het hele taalsysteem.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "taal",
+      "url": "https://etymologiebank.nl/trefwoord/taal"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "taal",
+      "url": "https://nl.wiktionary.org/wiki/taal"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "taal",
+      "url": "https://etymologiebank.nl/trefwoord/taal"
+    }
+  ]
+}

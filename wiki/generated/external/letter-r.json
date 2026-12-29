@@ -1,0 +1,43 @@
+{
+  "slug": "letter-r",
+  "title": "R",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "R is de 18e letter van het Nederlandse alfabet. Je schrijft de kleine letter r bijvoorbeeld aan het begin van rivier.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Griekse rho leek op onze P. Bij de Latijnse R werd de schuine poot een vast onderdeel van de lettervorm.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "R",
+      "url": "https://en.wikipedia.org/wiki/R"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "R",
+      "url": "https://en.wikipedia.org/wiki/R"
+    }
+  ]
+}

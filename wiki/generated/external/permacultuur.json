@@ -1,0 +1,43 @@
+{
+  "slug": "permacultuur",
+  "title": "Permacultuur",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ontwerpbenadering voor landbouw en leefomgevingen die langdurig gebruik van natuurlijke kringlopen nastreeft.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "permaculture",
+      "url": "https://dictionary.cambridge.org/dictionary/english/permaculture"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Engelse permaculture is gevormd uit permanent agriculture. Later werd het ook gelezen als permanent culture, waardoor het begrip ruimer werd dan landbouw.",
+    "source": {
+      "project": "Permaculture Association",
+      "language": "en",
+      "title": "What is Permaculture?",
+      "url": "https://www.permaculture.org.uk/what-is-permaculture?mmfile=whatispermaculture"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "permaculture",
+      "url": "https://dictionary.cambridge.org/dictionary/english/permaculture"
+    },
+    {
+      "project": "Permaculture Association",
+      "language": "en",
+      "title": "What is Permaculture?",
+      "url": "https://www.permaculture.org.uk/what-is-permaculture?mmfile=whatispermaculture"
+    }
+  ]
+}

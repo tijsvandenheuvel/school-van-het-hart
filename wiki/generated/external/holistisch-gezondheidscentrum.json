@@ -1,0 +1,43 @@
+{
+  "slug": "holistisch-gezondheidscentrum",
+  "title": "Holistisch gezondheidscentrum",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een centrum dat bij vragen over gezondheid naar de samenhang tussen verschillende aspecten van iemands leven kijkt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "holistisch",
+      "url": "https://www.woorden.org/woord/holistisch"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Holistisch hoort bij holisme, een term die gevormd is met Grieks holos, geheel. In deze samenstelling bepaalt het woord de benadering van het centrum.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "holisme",
+      "url": "https://etymologiebank.nl/trefwoord/holisme"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "holistisch",
+      "url": "https://www.woorden.org/woord/holistisch"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "holisme",
+      "url": "https://etymologiebank.nl/trefwoord/holisme"
+    }
+  ]
+}

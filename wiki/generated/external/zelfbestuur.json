@@ -1,0 +1,43 @@
+{
+  "slug": "zelfbestuur",
+  "title": "Zelfbestuur",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De bevoegdheid van een groep of gemeenschap om de eigen aangelegenheden te regelen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "zelfbestuur",
+      "url": "https://www.woorden.org/woord/zelfbestuur"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Zelf geeft aan wie bestuurt. Bestuur hoort bij besturen, dat naast sturen ook de betekenis leiden of beheersen heeft gekregen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bestuur",
+      "url": "https://etymologiebank.nl/trefwoord/bestuur"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "zelfbestuur",
+      "url": "https://www.woorden.org/woord/zelfbestuur"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bestuur",
+      "url": "https://etymologiebank.nl/trefwoord/bestuur"
+    }
+  ]
+}

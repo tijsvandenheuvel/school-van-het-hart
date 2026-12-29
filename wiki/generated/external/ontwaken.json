@@ -1,0 +1,43 @@
+{
+  "slug": "ontwaken",
+  "title": "Ontwaken",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Wakker worden uit de slaap of zich plotseling van iets bewust worden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ontwaken",
+      "url": "https://nl.wiktionary.org/wiki/ontwaken"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Ont- geeft hier het begin van een toestand aan. Ontwaken betekent dus beginnen te waken. De vorm is al in de dertiende eeuw opgetekend.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ontwaken",
+      "url": "https://etymologiebank.nl/trefwoord/ontwaken"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ontwaken",
+      "url": "https://nl.wiktionary.org/wiki/ontwaken"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ontwaken",
+      "url": "https://etymologiebank.nl/trefwoord/ontwaken"
+    }
+  ]
+}

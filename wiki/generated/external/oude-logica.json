@@ -1,0 +1,43 @@
+{
+  "slug": "oude-logica",
+  "title": "Oude logica",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een eerder gangbare manier van redeneren waarvan de uitgangspunten opnieuw ter discussie staan.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://nl.wiktionary.org/wiki/logica"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Logica gaat terug op de Griekse woordfamilie rond logos, redenering. Oude plaatst die denkwijze in een eerder tijdvak.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://etymologiebank.nl/trefwoord/logica"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://nl.wiktionary.org/wiki/logica"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://etymologiebank.nl/trefwoord/logica"
+    }
+  ]
+}

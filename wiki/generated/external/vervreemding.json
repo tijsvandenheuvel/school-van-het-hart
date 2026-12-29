@@ -1,0 +1,43 @@
+{
+  "slug": "vervreemding",
+  "title": "Vervreemding",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.250264+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het gevoel dat iets of iemand die je vertrouwd was steeds verder van je af komt te staan.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "vervreemding",
+      "url": "https://www.woorden.org/woord/vervreemding"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In de jaren vijftig raakte de term in omloop voor de groeiende afstand tussen mensen en hun werk of gemeenschap.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vervreemding",
+      "url": "https://etymologiebank.nl/trefwoord/vervreemding"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "vervreemding",
+      "url": "https://www.woorden.org/woord/vervreemding"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vervreemding",
+      "url": "https://etymologiebank.nl/trefwoord/vervreemding"
+    }
+  ]
+}

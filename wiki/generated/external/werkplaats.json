@@ -1,0 +1,43 @@
+{
+  "slug": "werkplaats",
+  "title": "Werkplaats",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ruimte die voor een bepaalde vorm van werk is ingericht, vaak om iets te maken of te herstellen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "werkplaats",
+      "url": "https://www.woorden.org/woord/werkplaats"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De samenstelling verbindt werk, Oudnederlands werc, met plaats. De activiteit geeft hier de plek haar naam.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://etymologiebank.nl/trefwoord/werk2"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "werkplaats",
+      "url": "https://www.woorden.org/woord/werkplaats"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://etymologiebank.nl/trefwoord/werk2"
+    }
+  ]
+}

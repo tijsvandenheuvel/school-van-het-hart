@@ -1,0 +1,43 @@
+{
+  "slug": "creativiteit",
+  "title": "Creativiteit",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het vermogen om nieuwe ideeën, oplossingen of vormen te bedenken en uit te werken.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "creativiteit",
+      "url": "https://www.woorden.org/woord/creativiteit"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het achtervoegsel -iteit maakt van creatief een zelfstandig naamwoord voor een eigenschap.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "creativiteit",
+      "url": "https://en.wiktionary.org/wiki/creativiteit"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "creativiteit",
+      "url": "https://www.woorden.org/woord/creativiteit"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "creativiteit",
+      "url": "https://en.wiktionary.org/wiki/creativiteit"
+    }
+  ]
+}

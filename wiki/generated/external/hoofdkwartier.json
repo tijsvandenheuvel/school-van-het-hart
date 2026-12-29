@@ -1,0 +1,43 @@
+{
+  "slug": "hoofdkwartier",
+  "title": "Hoofdkwartier",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De centrale plaats van waaruit een organisatie of leiding haar werkzaamheden coördineert.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "hoofdkwartier",
+      "url": "https://nl.wiktionary.org/wiki/hoofdkwartier"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Hoofd staat hier voor het voornaamste of leidinggevende. Die overdrachtelijke betekenis bouwt voort op de naam van het lichaamsdeel, Oudnederlands houit.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hoofd",
+      "url": "https://etymologiebank.nl/trefwoord/hoofd"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "hoofdkwartier",
+      "url": "https://nl.wiktionary.org/wiki/hoofdkwartier"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hoofd",
+      "url": "https://etymologiebank.nl/trefwoord/hoofd"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "school",
+  "title": "School",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een instelling of omgeving waar mensen onderwijs krijgen. Een groep met een gedeelde denkwijze kan eveneens een school heten.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "school",
+      "url": "https://nl.wiktionary.org/wiki/school"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Via Latijn schola gaat school terug op Grieks scholē. Dat betekende aanvankelijk vrije tijd, vervolgens tijd voor studie en uiteindelijk ook de plaats van het onderwijs.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "school",
+      "url": "https://etymologiebank.nl/trefwoord/school1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "school",
+      "url": "https://nl.wiktionary.org/wiki/school"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "school",
+      "url": "https://etymologiebank.nl/trefwoord/school1"
+    }
+  ]
+}

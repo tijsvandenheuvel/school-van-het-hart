@@ -1,0 +1,43 @@
+{
+  "slug": "schepper",
+  "title": "Schepper",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.259217+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Met een hoofdletter verwijst de Schepper naar God. Hier gaat het om mensen die iets tot stand brengen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "schepper",
+      "url": "https://www.woorden.org/woord/schepper"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het achtervoegsel -er duidt bij scheppen degene aan die de handeling verricht.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "nl",
+      "title": "schepper",
+      "url": "https://nl.wiktionary.org/wiki/schepper"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "schepper",
+      "url": "https://www.woorden.org/woord/schepper"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "nl",
+      "title": "schepper",
+      "url": "https://nl.wiktionary.org/wiki/schepper"
+    }
+  ]
+}

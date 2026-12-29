@@ -1,0 +1,43 @@
+{
+  "slug": "vrije-bijdrage",
+  "title": "Vrije bijdrage",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een bijdrage waarvan de gever zelf het bedrag bepaalt. Of geven ook facultatief is, hangt af van de afspraak.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bijdrage",
+      "url": "https://nl.wiktionary.org/wiki/bijdrage"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bijdrage is gevormd naar Duits Beitrag. Het woord werd eerst onder meer gebruikt voor een geschreven stuk en later ook voor een financiële gift.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bijdrage",
+      "url": "https://etymologiebank.nl/trefwoord/bijdrage"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bijdrage",
+      "url": "https://nl.wiktionary.org/wiki/bijdrage"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bijdrage",
+      "url": "https://etymologiebank.nl/trefwoord/bijdrage"
+    }
+  ]
+}

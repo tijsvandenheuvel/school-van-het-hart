@@ -1,0 +1,43 @@
+{
+  "slug": "eenheidsbewustzijn",
+  "title": "Eenheidsbewustzijn",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De ervaring of overtuiging dat afzonderlijke mensen of dingen deel uitmaken van één geheel.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://nl.wiktionary.org/wiki/eenheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Eenheid is gevormd uit een en -heid. De verbindings-s koppelt dit zelfstandig naamwoord aan bewustzijn.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://etymologiebank.nl/trefwoord/eenheid"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://nl.wiktionary.org/wiki/eenheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://etymologiebank.nl/trefwoord/eenheid"
+    }
+  ]
+}

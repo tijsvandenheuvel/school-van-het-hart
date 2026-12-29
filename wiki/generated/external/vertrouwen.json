@@ -1,0 +1,43 @@
+{
+  "slug": "vertrouwen",
+  "title": "Vertrouwen",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De verwachting dat iemand een afspraak nakomt of dat iets zal verlopen zoals gehoopt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vertrouwen",
+      "url": "https://nl.wiktionary.org/wiki/vertrouwen"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Middelnederlandse vertrouwen kon iets van iemand verwachten betekenen. De betekenis zich op iemand verlaten sluit daarbij aan.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vertrouwen",
+      "url": "https://etymologiebank.nl/trefwoord/vertrouwen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vertrouwen",
+      "url": "https://nl.wiktionary.org/wiki/vertrouwen"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vertrouwen",
+      "url": "https://etymologiebank.nl/trefwoord/vertrouwen"
+    }
+  ]
+}

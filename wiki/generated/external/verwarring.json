@@ -1,0 +1,43 @@
+{
+  "slug": "verwarring",
+  "title": "Verwarring",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een toestand waarin iemand de samenhang of het onderscheid tussen dingen niet meer goed ziet.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "verwarring",
+      "url": "https://www.woorden.org/woord/verwarring"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het werkwoord verwarren betekent in de war brengen. Het achtervoegsel -ing vormt de naam voor die handeling of de toestand die eruit volgt.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verwarren",
+      "url": "https://etymologiebank.nl/trefwoord/verwarren"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "verwarring",
+      "url": "https://www.woorden.org/woord/verwarring"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verwarren",
+      "url": "https://etymologiebank.nl/trefwoord/verwarren"
+    }
+  ]
+}

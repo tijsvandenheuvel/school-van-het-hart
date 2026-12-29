@@ -1,0 +1,43 @@
+{
+  "slug": "gathering",
+  "title": "Gathering",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Engels voor een bijeenkomst, vaak met een sociaal of gemeenschappelijk doel.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "gathering",
+      "url": "https://dictionary.cambridge.org/dictionary/english/gathering"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Oudengelse gaderung betekende al samenkomst. In het huidige gathering herken je gather, bijeenbrengen, en -ing.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "gathering",
+      "url": "https://en.wiktionary.org/wiki/gathering"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "gathering",
+      "url": "https://dictionary.cambridge.org/dictionary/english/gathering"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "gathering",
+      "url": "https://en.wiktionary.org/wiki/gathering"
+    }
+  ]
+}

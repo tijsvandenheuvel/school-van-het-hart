@@ -1,0 +1,43 @@
+{
+  "slug": "cirkels",
+  "title": "Cirkels",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Ronde lijnen waarvan alle punten even ver van het middelpunt liggen. Ook mensen die in een kring zitten vormen een cirkel.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "cirkel",
+      "url": "https://nl.wiktionary.org/wiki/cirkel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Latijn circulus was een verkleinwoord van circus, kring. In het Middelnederlands kon cirkel ook een diadeem aanduiden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "cirkel",
+      "url": "https://etymologiebank.nl/trefwoord/cirkel"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "cirkel",
+      "url": "https://nl.wiktionary.org/wiki/cirkel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "cirkel",
+      "url": "https://etymologiebank.nl/trefwoord/cirkel"
+    }
+  ]
+}

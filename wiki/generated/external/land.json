@@ -1,0 +1,43 @@
+{
+  "slug": "land",
+  "title": "Land",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Grondgebied, het droge deel van het aardoppervlak of een gebied met een eigen bestuur.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "land",
+      "url": "https://nl.wiktionary.org/wiki/land"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Land is een oud Germaans woord. Het Nederlands, Duits en Engels hebben dezelfde vorm bewaard, met deels verschillende betekenissen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "land",
+      "url": "https://etymologiebank.nl/trefwoord/land"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "land",
+      "url": "https://nl.wiktionary.org/wiki/land"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "land",
+      "url": "https://etymologiebank.nl/trefwoord/land"
+    }
+  ]
+}

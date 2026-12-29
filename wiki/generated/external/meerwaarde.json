@@ -1,0 +1,43 @@
+{
+  "slug": "meerwaarde",
+  "title": "Meerwaarde",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.255375+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De extra waarde die iets krijgt door wat eraan toegevoegd wordt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "meerwaarde",
+      "url": "https://www.woorden.org/woord/meerwaarde"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Meerwaarde is samengesteld uit meer en waarde. Beter Weten is een vrije lezing van de letters BTW.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "nl",
+      "title": "meerwaarde",
+      "url": "https://nl.wiktionary.org/wiki/meerwaarde"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "meerwaarde",
+      "url": "https://www.woorden.org/woord/meerwaarde"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "nl",
+      "title": "meerwaarde",
+      "url": "https://nl.wiktionary.org/wiki/meerwaarde"
+    }
+  ]
+}

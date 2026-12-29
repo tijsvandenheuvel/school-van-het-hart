@@ -1,0 +1,43 @@
+{
+  "slug": "beweging",
+  "title": "Beweging",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een verandering van plaats of houding. Ook een groep mensen die eenzelfde verandering nastreeft heet een beweging.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "beweging",
+      "url": "https://nl.wiktionary.org/wiki/beweging"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het achtervoegsel -ing maakt van bewegen een zelfstandig naamwoord. Het werkwoord verschijnt in het Middelnederlands als beweghen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "beweging",
+      "url": "https://etymologiebank.nl/trefwoord/beweging"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "beweging",
+      "url": "https://nl.wiktionary.org/wiki/beweging"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "beweging",
+      "url": "https://etymologiebank.nl/trefwoord/beweging"
+    }
+  ]
+}

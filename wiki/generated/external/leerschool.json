@@ -1,0 +1,43 @@
+{
+  "slug": "leerschool",
+  "title": "Leerschool",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een omgeving of ervaring waardoor iemand kennis of praktische wijsheid opdoet.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "leerschool",
+      "url": "https://nl.wiktionary.org/wiki/leerschool"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Leer- is de stam van leren. Dat werkwoord kon zowel kennis opdoen als onderrichten betekenen. In leerschool staat het opdoen van ervaring voorop.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "leren",
+      "url": "https://etymologiebank.nl/trefwoord/leren1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "leerschool",
+      "url": "https://nl.wiktionary.org/wiki/leerschool"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "leren",
+      "url": "https://etymologiebank.nl/trefwoord/leren1"
+    }
+  ]
+}

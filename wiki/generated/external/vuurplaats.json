@@ -1,0 +1,43 @@
+{
+  "slug": "vuurplaats",
+  "title": "Vuurplaats",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een plek die is ingericht of wordt gebruikt om een vuur te maken.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "vuurplaats",
+      "url": "https://www.woorden.org/woord/vuurplaats"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Vuur benoemt de functie van de plaats. Plaats kwam via Oudfrans place in het Nederlands en duidde onder meer een open plek aan.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "plaats",
+      "url": "https://etymologiebank.nl/trefwoord/plaats"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "vuurplaats",
+      "url": "https://www.woorden.org/woord/vuurplaats"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "plaats",
+      "url": "https://etymologiebank.nl/trefwoord/plaats"
+    }
+  ]
+}

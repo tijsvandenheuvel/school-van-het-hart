@@ -1,0 +1,43 @@
+{
+  "slug": "centrum-voor-collectieve-bewustwording",
+  "title": "Centrum voor collectieve bewustwording",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een plaats waar mensen samen onderzoeken wat ze waarnemen en hoe hun handelen elkaar beïnvloedt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "collectief",
+      "url": "https://nl.wiktionary.org/wiki/collectief"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In deze benaming geeft collectief aan wie het proces doormaakt. Het woord kwam via Frans collectif uit het Latijn en houdt verband met bijeenbrengen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "collectief",
+      "url": "https://etymologiebank.nl/trefwoord/collectief"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "collectief",
+      "url": "https://nl.wiktionary.org/wiki/collectief"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "collectief",
+      "url": "https://etymologiebank.nl/trefwoord/collectief"
+    }
+  ]
+}

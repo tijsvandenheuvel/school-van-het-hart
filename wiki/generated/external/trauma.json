@@ -1,0 +1,43 @@
+{
+  "slug": "trauma",
+  "title": "Trauma",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een lichamelijk letsel of een psychische verwonding na een ingrijpende gebeurtenis.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://nl.wiktionary.org/wiki/trauma"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Griekse trauma betekende wond. De Etymologiebank vermeldt lichamelijk letsel in 1778 en psychisch trauma in een tekst uit 1905.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://etymologiebank.nl/trefwoord/trauma"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://nl.wiktionary.org/wiki/trauma"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://etymologiebank.nl/trefwoord/trauma"
+    }
+  ]
+}

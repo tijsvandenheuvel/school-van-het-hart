@@ -1,0 +1,43 @@
+{
+  "slug": "heldere-communicatie",
+  "title": "Heldere communicatie",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een uitwisseling waarbij de ontvanger kan begrijpen wat de afzender bedoelt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "communicatie",
+      "url": "https://nl.wiktionary.org/wiki/communicatie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Helder is hier figuurlijk gebruikt. De d in helder is tussen de l en de r van heller komen te staan. Bij communicatie gaat het om begrijpelijkheid.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "helder",
+      "url": "https://etymologiebank.nl/trefwoord/helder1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "communicatie",
+      "url": "https://nl.wiktionary.org/wiki/communicatie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "helder",
+      "url": "https://etymologiebank.nl/trefwoord/helder1"
+    }
+  ]
+}

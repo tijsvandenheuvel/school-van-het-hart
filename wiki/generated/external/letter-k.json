@@ -1,0 +1,43 @@
+{
+  "slug": "letter-k",
+  "title": "K",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "K is de 11e letter van het Nederlandse alfabet. Je schrijft de kleine letter k bijvoorbeeld aan het begin van kring.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Griekse kappa gaat terug op het Semitische kaf. De K bleef in het Latijnse alfabet staan, al gebruikten de Romeinen voor de k-klank meestal de C.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "K",
+      "url": "https://en.wikipedia.org/wiki/K"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "K",
+      "url": "https://en.wikipedia.org/wiki/K"
+    }
+  ]
+}

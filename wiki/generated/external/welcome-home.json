@@ -1,0 +1,43 @@
+{
+  "slug": "welcome-home",
+  "title": "Welcome home",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een Engelse begroeting voor iemand die thuiskomt. Op een gathering wordt ze ook gebruikt om een nieuwkomer te ontvangen.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "welcome",
+      "url": "https://dictionary.cambridge.org/dictionary/english/welcome"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Nederlandse welkom en het Engelse welcome zijn verwant. In het Middelnederlands bestonden vormen als willecome. Home voegt aan de begroeting de thuisplek toe.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "welkom",
+      "url": "https://etymologiebank.nl/trefwoord/welkom"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "welcome",
+      "url": "https://dictionary.cambridge.org/dictionary/english/welcome"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "welkom",
+      "url": "https://etymologiebank.nl/trefwoord/welkom"
+    }
+  ]
+}

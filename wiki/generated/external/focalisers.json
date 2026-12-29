@@ -1,0 +1,43 @@
+{
+  "slug": "focalisers",
+  "title": "Focalisers",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Binnen een werkgroep zijn dit de mensen die een bepaalde taak onder de aandacht houden en het overleg daarover helpen organiseren.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "focus",
+      "url": "https://dictionary.cambridge.org/dictionary/english/focus"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Engelse vorm focaliser is opgebouwd rond focal en het werkwoord focalise. Het grondwoord focus betekende in het Latijn haard of vuurplaats. De betekenis brandpunt ontstond in de optica.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "focus",
+      "url": "https://en.wiktionary.org/wiki/focus"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "focus",
+      "url": "https://dictionary.cambridge.org/dictionary/english/focus"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "focus",
+      "url": "https://en.wiktionary.org/wiki/focus"
+    }
+  ]
+}

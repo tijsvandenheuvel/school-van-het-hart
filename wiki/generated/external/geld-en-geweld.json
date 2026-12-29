@@ -1,0 +1,43 @@
+{
+  "slug": "geld-en-geweld",
+  "title": "Geld en geweld",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een woordpaar dat financiële macht en de mogelijkheid om dwang uit te oefenen met elkaar in verband brengt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "geweld",
+      "url": "https://nl.wiktionary.org/wiki/geweld"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De klankovereenkomst is opvallend. Geweld gaat terug op Oudnederlands geuualt en hoort bij de woordfamilie van macht uitoefenen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "geweld",
+      "url": "https://etymologiebank.nl/trefwoord/geweld"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "geweld",
+      "url": "https://nl.wiktionary.org/wiki/geweld"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "geweld",
+      "url": "https://etymologiebank.nl/trefwoord/geweld"
+    }
+  ]
+}

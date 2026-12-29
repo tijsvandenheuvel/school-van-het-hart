@@ -1,0 +1,43 @@
+{
+  "slug": "magic-hat",
+  "title": "Magic Hat",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een hoed of andere inzamelpot waarin deelnemers vrijwillig geld leggen voor gezamenlijke uitgaven van een gathering.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "A Rainbow Guide",
+      "url": "https://welcomehome.org/rainbow/info/rainbow.guide.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Engelse woorden betekenen letterlijk magische hoed. Hat gaat terug op Oudengels hætt. In de naam van de inzameling staat de hoed voor wat de groep bijeenbrengt.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "hat",
+      "url": "https://en.wiktionary.org/wiki/hat"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "A Rainbow Guide",
+      "url": "https://welcomehome.org/rainbow/info/rainbow.guide.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "hat",
+      "url": "https://en.wiktionary.org/wiki/hat"
+    }
+  ]
+}

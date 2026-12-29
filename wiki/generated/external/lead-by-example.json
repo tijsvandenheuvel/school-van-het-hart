@@ -1,0 +1,43 @@
+{
+  "slug": "lead-by-example",
+  "title": "Lead by example",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Engelse uitdrukking voor leidinggeven door zelf het gedrag te laten zien dat je van anderen vraagt.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "example",
+      "url": "https://dictionary.cambridge.org/dictionary/english/example"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Lead is hier het werkwoord leiden. Het komt van Oudengels lǣdan. By example beschrijft hoe iemand leiding geeft.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "lead",
+      "url": "https://en.wiktionary.org/wiki/lead"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "example",
+      "url": "https://dictionary.cambridge.org/dictionary/english/example"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "lead",
+      "url": "https://en.wiktionary.org/wiki/lead"
+    }
+  ]
+}

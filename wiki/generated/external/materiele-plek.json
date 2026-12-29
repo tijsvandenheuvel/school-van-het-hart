@@ -1,0 +1,43 @@
+{
+  "slug": "materiele-plek",
+  "title": "Materiële plek",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een concrete, fysieke locatie waar een activiteit kan plaatsvinden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "plek",
+      "url": "https://nl.wiktionary.org/wiki/plek"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Materiële is de verbogen vorm van materieel, uit de woordfamilie van Latijn materia, stof. Het woord benadrukt het tastbare karakter van de plek.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "materie",
+      "url": "https://etymologiebank.nl/trefwoord/materie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "plek",
+      "url": "https://nl.wiktionary.org/wiki/plek"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "materie",
+      "url": "https://etymologiebank.nl/trefwoord/materie"
+    }
+  ]
+}

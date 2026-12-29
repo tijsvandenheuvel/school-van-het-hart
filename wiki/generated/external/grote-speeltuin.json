@@ -1,0 +1,43 @@
+{
+  "slug": "grote-speeltuin",
+  "title": "Grote speeltuin",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ruime plek met speelmogelijkheden, ook figuurlijk een omgeving waar veel te experimenteren valt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "speeltuin",
+      "url": "https://nl.wiktionary.org/wiki/speeltuin"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Speeltuin is opgebouwd uit speel- en tuin. De ontwikkeling van openbare speelterreinen in de negentiende eeuw gaf het woord een concrete maatschappelijke betekenis.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "speeltuin",
+      "url": "https://etymologiebank.nl/trefwoord/speeltuin"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "speeltuin",
+      "url": "https://nl.wiktionary.org/wiki/speeltuin"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "speeltuin",
+      "url": "https://etymologiebank.nl/trefwoord/speeltuin"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "bodem",
+  "title": "Bodem",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De onderste laag van iets, bijvoorbeeld van een vat, een waterloop of de grond waarin planten groeien.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bodem",
+      "url": "https://nl.wiktionary.org/wiki/bodem"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Middelnederlandse bodem had al de betekenis grondvlak. Het Engelse bottom is een verwant woord.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bodem",
+      "url": "https://etymologiebank.nl/trefwoord/bodem"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bodem",
+      "url": "https://nl.wiktionary.org/wiki/bodem"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bodem",
+      "url": "https://etymologiebank.nl/trefwoord/bodem"
+    }
+  ]
+}

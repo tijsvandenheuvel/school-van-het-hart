@@ -1,0 +1,43 @@
+{
+  "slug": "angst",
+  "title": "Angst",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een gevoel van dreiging dat ook kan optreden als het gevaar nog onzeker is.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "angst",
+      "url": "https://nl.wiktionary.org/wiki/angst"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Oudnederlands angust betekende zowel benauwdheid als vrees. Het woord is verwant met eng in de zin van nauw.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "angst",
+      "url": "https://etymologiebank.nl/trefwoord/angst1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "angst",
+      "url": "https://nl.wiktionary.org/wiki/angst"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "angst",
+      "url": "https://etymologiebank.nl/trefwoord/angst1"
+    }
+  ]
+}

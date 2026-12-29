@@ -1,0 +1,43 @@
+{
+  "slug": "collectieve-bewustwording",
+  "title": "Collectieve bewustwording",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een groep gaat gezamenlijk een situatie of terugkerend patroon herkennen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bewustwording",
+      "url": "https://www.woorden.org/woord/bewustwording"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Collectieve is de verbogen vorm van collectief. Het Franse collectif en Latijnse collectivus verwijzen naar het samenbrengen van afzonderlijke delen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "collectief",
+      "url": "https://etymologiebank.nl/trefwoord/collectief"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bewustwording",
+      "url": "https://www.woorden.org/woord/bewustwording"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "collectief",
+      "url": "https://etymologiebank.nl/trefwoord/collectief"
+    }
+  ]
+}

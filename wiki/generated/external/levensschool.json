@@ -1,0 +1,43 @@
+{
+  "slug": "levensschool",
+  "title": "Levensschool",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een benaming voor het leven als leeromgeving of voor een school die dagelijkse ervaringen als lesstof gebruikt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "leerschool",
+      "url": "https://nl.wiktionary.org/wiki/leerschool"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Leven en school zijn verbonden door een tussen-s. Leven is hier het zelfstandig naamwoord voor het bestaan, verwant aan het werkwoord leven.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "leven",
+      "url": "https://etymologiebank.nl/trefwoord/leven1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "leerschool",
+      "url": "https://nl.wiktionary.org/wiki/leerschool"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "leven",
+      "url": "https://etymologiebank.nl/trefwoord/leven1"
+    }
+  ]
+}

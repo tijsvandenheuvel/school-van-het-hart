@@ -1,0 +1,43 @@
+{
+  "slug": "inzicht",
+  "title": "Inzicht",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Begrip van hoe iets in elkaar zit of hoe verschillende zaken met elkaar samenhangen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "inzicht",
+      "url": "https://nl.wiktionary.org/wiki/inzicht"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Inzicht combineert in en zicht. In de zestiende eeuw kon insichte nemen al betekenen dat men iets in aanmerking nam.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "inzicht",
+      "url": "https://etymologiebank.nl/trefwoord/inzicht"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "inzicht",
+      "url": "https://nl.wiktionary.org/wiki/inzicht"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "inzicht",
+      "url": "https://etymologiebank.nl/trefwoord/inzicht"
+    }
+  ]
+}

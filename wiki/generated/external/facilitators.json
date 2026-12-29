@@ -1,0 +1,43 @@
+{
+  "slug": "facilitators",
+  "title": "Facilitators",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.261479+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Iemand die het voor een groep makkelijker maakt om samen iets te doen of te bespreken.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "facilitator",
+      "url": "https://dictionary.cambridge.org/dictionary/english/facilitator"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Engelse facilitator is gevormd uit facilitate, iets makkelijker maken, en het achtervoegsel -or.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "facilitator",
+      "url": "https://en.wiktionary.org/wiki/facilitator"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "facilitator",
+      "url": "https://dictionary.cambridge.org/dictionary/english/facilitator"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "facilitator",
+      "url": "https://en.wiktionary.org/wiki/facilitator"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "lucht",
+  "title": "Lucht",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het mengsel van gassen dat de aarde omringt. Het woord kan ook de hemel boven ons of een geur aanduiden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "lucht",
+      "url": "https://nl.wiktionary.org/wiki/lucht"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Middelnederlands logt en lucht zijn oudere vormen. Het Nederlandse woord is verwant met Duits Luft.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "lucht",
+      "url": "https://etymologiebank.nl/trefwoord/lucht1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "lucht",
+      "url": "https://nl.wiktionary.org/wiki/lucht"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "lucht",
+      "url": "https://etymologiebank.nl/trefwoord/lucht1"
+    }
+  ]
+}

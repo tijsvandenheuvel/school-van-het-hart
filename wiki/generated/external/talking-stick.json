@@ -1,0 +1,43 @@
+{
+  "slug": "talking-stick",
+  "title": "Talking stick",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een praatstok die in een kring aangeeft wie het woord heeft. De stok wordt aan een volgende spreker doorgegeven.",
+    "source": {
+      "project": "Taino Museum",
+      "language": "en",
+      "title": "Talking Stick",
+      "url": "https://tainomuseum.org/talking-stick/"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Talking geeft de functie van de stick aan. Het Engelse stick gaat terug op Oudengels sticca, een stokje of staafje.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "stick",
+      "url": "https://en.wiktionary.org/wiki/stick"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Taino Museum",
+      "language": "en",
+      "title": "Talking Stick",
+      "url": "https://tainomuseum.org/talking-stick/"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "stick",
+      "url": "https://en.wiktionary.org/wiki/stick"
+    }
+  ]
+}

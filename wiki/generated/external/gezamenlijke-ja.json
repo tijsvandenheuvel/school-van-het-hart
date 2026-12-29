@@ -1,0 +1,43 @@
+{
+  "slug": "gezamenlijke-ja",
+  "title": "Gezamenlijke ja",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een bevestiging waarmee meerdere mensen uitspreken dat ze een voorstel steunen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ja",
+      "url": "https://nl.wiktionary.org/wiki/ja"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Ja is een oud Germaans antwoordwoord. In het gezamenlijke ja wordt het als zelfstandig naamwoord gebruikt, met een lidwoord en een bijvoeglijk naamwoord.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ja",
+      "url": "https://etymologiebank.nl/trefwoord/ja1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ja",
+      "url": "https://nl.wiktionary.org/wiki/ja"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ja",
+      "url": "https://etymologiebank.nl/trefwoord/ja1"
+    }
+  ]
+}

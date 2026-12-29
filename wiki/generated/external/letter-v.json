@@ -1,0 +1,43 @@
+{
+  "slug": "letter-v",
+  "title": "V",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "V is de 22e letter van het Nederlandse alfabet. Je schrijft de kleine letter v bijvoorbeeld aan het begin van vrede.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Latijnse V gaat terug op de Griekse upsilon. Bij de Romeinen kon V zowel een oe-klank als een w-achtige klank aanduiden.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "V",
+      "url": "https://en.wikipedia.org/wiki/V"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "V",
+      "url": "https://en.wikipedia.org/wiki/V"
+    }
+  ]
+}

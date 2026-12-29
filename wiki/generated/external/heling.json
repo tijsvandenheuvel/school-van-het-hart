@@ -1,0 +1,43 @@
+{
+  "slug": "heling",
+  "title": "Heling",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het proces van genezen of weer heel worden, hier ook in emotionele zin.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "heling",
+      "url": "https://nl.wiktionary.org/wiki/heling"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Heling bestaat uit helen en -ing. Helen is van heel afgeleid en betekende al vroeg gezond maken. Het woord voor het verhandelen van gestolen spullen komt van een ander werkwoord.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "helen",
+      "url": "https://etymologiebank.nl/trefwoord/helen1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "heling",
+      "url": "https://nl.wiktionary.org/wiki/heling"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "helen",
+      "url": "https://etymologiebank.nl/trefwoord/helen1"
+    }
+  ]
+}

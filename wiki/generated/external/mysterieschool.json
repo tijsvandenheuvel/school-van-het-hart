@@ -1,0 +1,43 @@
+{
+  "slug": "mysterieschool",
+  "title": "Mysterieschool",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een benaming voor een leergemeenschap die zich bezighoudt met inwijding, verborgen kennis of levensraadsels.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "mysterie",
+      "url": "https://nl.wiktionary.org/wiki/mysterie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Mysterie kwam via Latijn mysterium uit Grieks mysterion, geheim of inwijdingsritueel. School benoemt de omgeving waarin die kennis wordt doorgegeven.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "mysterie",
+      "url": "https://etymologiebank.nl/trefwoord/mysterie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "mysterie",
+      "url": "https://nl.wiktionary.org/wiki/mysterie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "mysterie",
+      "url": "https://etymologiebank.nl/trefwoord/mysterie"
+    }
+  ]
+}

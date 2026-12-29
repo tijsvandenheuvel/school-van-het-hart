@@ -1,0 +1,43 @@
+{
+  "slug": "logica",
+  "title": "Logica",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De studie van geldige redeneringen, ook de samenhang die een gedachtegang begrijpelijk maakt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://nl.wiktionary.org/wiki/logica"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het woord kwam via Frans logique en Latijn logica uit het Grieks. Het is verwant met logos, woord of redenering.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://etymologiebank.nl/trefwoord/logica"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://nl.wiktionary.org/wiki/logica"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "logica",
+      "url": "https://etymologiebank.nl/trefwoord/logica"
+    }
+  ]
+}

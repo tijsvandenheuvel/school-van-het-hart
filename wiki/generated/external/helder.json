@@ -1,0 +1,43 @@
+{
+  "slug": "helder",
+  "title": "Helder",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Duidelijk waarneembaar of gemakkelijk te begrijpen, zoals een heldere klank of uitleg.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "helder",
+      "url": "https://nl.wiktionary.org/wiki/helder"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Helder ontstond uit heller doordat er tussen de l en de r een d werd uitgesproken. Hetzelfde verschijnsel zie je in kelder.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "helder",
+      "url": "https://etymologiebank.nl/trefwoord/helder1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "helder",
+      "url": "https://nl.wiktionary.org/wiki/helder"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "helder",
+      "url": "https://etymologiebank.nl/trefwoord/helder1"
+    }
+  ]
+}

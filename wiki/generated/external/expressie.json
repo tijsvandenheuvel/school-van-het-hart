@@ -1,0 +1,43 @@
+{
+  "slug": "expressie",
+  "title": "Expressie",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De zichtbare of hoorbare vorm waarin iemand een gevoel of gedachte uitdrukt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "expressie",
+      "url": "https://nl.wiktionary.org/wiki/expressie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Nederlandse woord kwam via Frans expression uit Latijn expressio. Het bijbehorende werkwoord exprimere betekende letterlijk uitdrukken.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "expressie",
+      "url": "https://etymologiebank.nl/trefwoord/expressie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "expressie",
+      "url": "https://nl.wiktionary.org/wiki/expressie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "expressie",
+      "url": "https://etymologiebank.nl/trefwoord/expressie"
+    }
+  ]
+}

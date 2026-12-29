@@ -1,0 +1,43 @@
+{
+  "slug": "werkwoord",
+  "title": "Werkwoord",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een woordsoort die onder meer een handeling, gebeurtenis of toestand kan uitdrukken en vormen voor tijd en persoon kan hebben.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "werkwoord",
+      "url": "https://www.woorden.org/woord/werkwoord"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Zeventiende-eeuwse grammatici gebruikten werkwoord als Nederlandse weergave van Latijn verbum. Alleen woord bleek te dubbelzinnig.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werkwoord",
+      "url": "https://etymologiebank.nl/trefwoord/werkwoord"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "werkwoord",
+      "url": "https://www.woorden.org/woord/werkwoord"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werkwoord",
+      "url": "https://etymologiebank.nl/trefwoord/werkwoord"
+    }
+  ]
+}

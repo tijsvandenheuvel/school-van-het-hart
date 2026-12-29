@@ -1,0 +1,43 @@
+{
+  "slug": "vrede",
+  "title": "Vrede",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een toestand zonder oorlog of vijandschap, ook rust in een verhouding of in jezelf.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vrede",
+      "url": "https://nl.wiktionary.org/wiki/vrede"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Oudnederlandse vorm fritho duidde al op rust of de afwezigheid van strijd. Duits Friede is ermee verwant.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrede",
+      "url": "https://etymologiebank.nl/trefwoord/vrede"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vrede",
+      "url": "https://nl.wiktionary.org/wiki/vrede"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrede",
+      "url": "https://etymologiebank.nl/trefwoord/vrede"
+    }
+  ]
+}

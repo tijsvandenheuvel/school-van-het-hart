@@ -1,0 +1,43 @@
+{
+  "slug": "helend-communiceren",
+  "title": "Helend communiceren",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een manier van spreken en luisteren die ruimte probeert te maken voor herstel na een kwetsing.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "communiceren",
+      "url": "https://nl.wiktionary.org/wiki/communiceren"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Communiceren hangt samen met Latijn communicare, delen of meedelen. Helend is het tegenwoordig deelwoord van helen en drukt hier een bedoeling uit.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "communiceren",
+      "url": "https://etymologiebank.nl/trefwoord/communiceren"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "communiceren",
+      "url": "https://nl.wiktionary.org/wiki/communiceren"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "communiceren",
+      "url": "https://etymologiebank.nl/trefwoord/communiceren"
+    }
+  ]
+}

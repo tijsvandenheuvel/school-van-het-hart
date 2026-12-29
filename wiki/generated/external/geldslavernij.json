@@ -1,0 +1,43 @@
+{
+  "slug": "geldslavernij",
+  "title": "Geldslavernij",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een beeldende benaming voor een vergaande afhankelijkheid van geld, loon of schulden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "slavernij",
+      "url": "https://nl.wiktionary.org/wiki/slavernij"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De samenstelling gebruikt slavernij figuurlijk. Slaaf gaat via middeleeuwse vormen terug op de volksnaam Slavisch, doordat veel Slaven als gevangenen werden verhandeld.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "slaaf",
+      "url": "https://etymologiebank.nl/trefwoord/slaaf"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "slavernij",
+      "url": "https://nl.wiktionary.org/wiki/slavernij"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "slaaf",
+      "url": "https://etymologiebank.nl/trefwoord/slaaf"
+    }
+  ]
+}

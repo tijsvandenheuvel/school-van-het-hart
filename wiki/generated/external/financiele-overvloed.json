@@ -1,0 +1,43 @@
+{
+  "slug": "financiele-overvloed",
+  "title": "Financiële overvloed",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een situatie waarin meer geld beschikbaar is dan voor de voorziene uitgaven nodig is.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "overvloed",
+      "url": "https://nl.wiktionary.org/wiki/overvloed"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het woord overvloed bevat het beeld van een vloed die over een grens gaat. De aanduiding voor een ruime hoeveelheid wordt hier op geld toegepast.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "overvloed",
+      "url": "https://etymologiebank.nl/trefwoord/overvloed"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "overvloed",
+      "url": "https://nl.wiktionary.org/wiki/overvloed"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "overvloed",
+      "url": "https://etymologiebank.nl/trefwoord/overvloed"
+    }
+  ]
+}

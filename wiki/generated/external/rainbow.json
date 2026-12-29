@@ -1,0 +1,43 @@
+{
+  "slug": "rainbow",
+  "title": "Rainbow",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Engels voor regenboog en in deze context de korte naam van de beweging rond de Rainbow Gatherings.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Oudengels regnboga bestond al uit regen en boog. Het hedendaagse rainbow bewaart precies die twee delen.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "rainbow",
+      "url": "https://en.wiktionary.org/wiki/rainbow"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "rainbow",
+      "url": "https://en.wiktionary.org/wiki/rainbow"
+    }
+  ]
+}

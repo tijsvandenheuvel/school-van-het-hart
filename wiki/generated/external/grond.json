@@ -1,0 +1,43 @@
+{
+  "slug": "grond",
+  "title": "Grond",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het oppervlak waarop we staan, de stof waaruit de bodem bestaat of de reden waarop een bewering rust.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://nl.wiktionary.org/wiki/grond"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Grond is een oud Germaans woord met verwanten als Duits Grund en Engels ground. De betekenissen bodem en grondslag liggen dicht bij elkaar.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://etymologiebank.nl/trefwoord/grond"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://nl.wiktionary.org/wiki/grond"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://etymologiebank.nl/trefwoord/grond"
+    }
+  ]
+}

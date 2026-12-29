@@ -1,0 +1,43 @@
+{
+  "slug": "taalbewustzijn",
+  "title": "Taalbewustzijn",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het vermogen om na te denken over hoe taal in elkaar zit en wat een woordkeuze bij anderen oproept.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "taal",
+      "url": "https://nl.wiktionary.org/wiki/taal"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Taal en bewustzijn zijn samengevoegd. In bewustzijn zijn de oudere woorden bewust en zijn nog herkenbaar.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewustzijn",
+      "url": "https://etymologiebank.nl/trefwoord/bewustzijn"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "taal",
+      "url": "https://nl.wiktionary.org/wiki/taal"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewustzijn",
+      "url": "https://etymologiebank.nl/trefwoord/bewustzijn"
+    }
+  ]
+}

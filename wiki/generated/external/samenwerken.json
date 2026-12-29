@@ -1,0 +1,43 @@
+{
+  "slug": "samenwerken",
+  "title": "Samenwerken",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Met twee of meer mensen aan een gemeenschappelijk resultaat werken.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "samenwerken",
+      "url": "https://nl.wiktionary.org/wiki/samenwerken"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Samenwerken is een scheidbaar werkwoord. In ‘wij werken samen’ zie je de twee delen terug. Werk is al als werc in het Oudnederlands bekend.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://etymologiebank.nl/trefwoord/werk2"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "samenwerken",
+      "url": "https://nl.wiktionary.org/wiki/samenwerken"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://etymologiebank.nl/trefwoord/werk2"
+    }
+  ]
+}

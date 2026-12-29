@@ -1,0 +1,43 @@
+{
+  "slug": "bewustwording",
+  "title": "Bewustwording",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het proces waarin iemand iets gaat opmerken of doorzien dat eerder aan de aandacht ontsnapte.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bewustwording",
+      "url": "https://www.woorden.org/woord/bewustwording"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De delen zijn bewust en wording. Het tweede deel komt van worden, waardoor het woord een overgang benoemt.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "bewustwording",
+      "url": "https://en.wiktionary.org/wiki/bewustwording"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bewustwording",
+      "url": "https://www.woorden.org/woord/bewustwording"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "bewustwording",
+      "url": "https://en.wiktionary.org/wiki/bewustwording"
+    }
+  ]
+}

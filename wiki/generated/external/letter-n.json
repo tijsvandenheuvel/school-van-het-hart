@@ -1,0 +1,43 @@
+{
+  "slug": "letter-n",
+  "title": "N",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "N is de 14e letter van het Nederlandse alfabet. Je schrijft de kleine letter n bijvoorbeeld aan het begin van natuur.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De N stamt via de Griekse nu en het Etruskische schrift af van het Fenicische nun. De letter behield de n-klank.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "N",
+      "url": "https://en.wikipedia.org/wiki/N"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "N",
+      "url": "https://en.wikipedia.org/wiki/N"
+    }
+  ]
+}

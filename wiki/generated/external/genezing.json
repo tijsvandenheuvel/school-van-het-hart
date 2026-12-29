@@ -1,0 +1,43 @@
+{
+  "slug": "genezing",
+  "title": "Genezing",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het proces waarin een ziekte of verwonding verdwijnt of herstelt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "genezing",
+      "url": "https://nl.wiktionary.org/wiki/genezing"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Genezing is gevormd met -ing bij genezen. Oudere betekenissen van dat werkwoord omvatten ook behouden blijven en aan gevaar ontkomen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "genezen",
+      "url": "https://etymologiebank.nl/trefwoord/genezen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "genezing",
+      "url": "https://nl.wiktionary.org/wiki/genezing"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "genezen",
+      "url": "https://etymologiebank.nl/trefwoord/genezen"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "family",
+  "title": "Family",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Engels voor familie of gezin. Het woord kan ook een groep aanduiden die zich nauw verbonden voelt.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "family",
+      "url": "https://dictionary.cambridge.org/dictionary/english/family"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Via Middelengels famylye gaat family terug op Latijn familia. Dat woord omvatte oorspronkelijk het hele huishouden.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "family",
+      "url": "https://en.wiktionary.org/wiki/family"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "family",
+      "url": "https://dictionary.cambridge.org/dictionary/english/family"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "family",
+      "url": "https://en.wiktionary.org/wiki/family"
+    }
+  ]
+}

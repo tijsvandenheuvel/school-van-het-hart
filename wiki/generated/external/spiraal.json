@@ -1,0 +1,43 @@
+{
+  "slug": "spiraal",
+  "title": "Spiraal",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.259977+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een lijn die om een punt draait en er steeds dichter bij of verder van komt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "spiraal",
+      "url": "https://www.woorden.org/woord/spiraal"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het woord is via Frans spiral in het Nederlands gekomen. In 1795 kwam het naast krullijn voor.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spiraal",
+      "url": "https://etymologiebank.nl/trefwoord/spiraal"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "spiraal",
+      "url": "https://www.woorden.org/woord/spiraal"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spiraal",
+      "url": "https://etymologiebank.nl/trefwoord/spiraal"
+    }
+  ]
+}

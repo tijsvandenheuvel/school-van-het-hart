@@ -1,0 +1,43 @@
+{
+  "slug": "materie",
+  "title": "Materie",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Stof waaruit iets bestaat. In een andere betekenis is materie het onderwerp dat wordt behandeld.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "materie",
+      "url": "https://nl.wiktionary.org/wiki/materie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Latijn materia kon bouwstof of materiaal aanduiden. Ook de figuurlijke betekenis onderwerp heeft oude wortels.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "materie",
+      "url": "https://etymologiebank.nl/trefwoord/materie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "materie",
+      "url": "https://nl.wiktionary.org/wiki/materie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "materie",
+      "url": "https://etymologiebank.nl/trefwoord/materie"
+    }
+  ]
+}

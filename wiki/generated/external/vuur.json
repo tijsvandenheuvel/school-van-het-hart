@@ -1,0 +1,43 @@
+{
+  "slug": "vuur",
+  "title": "Vuur",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het verschijnsel waarbij materiaal brandt en warmte en vaak licht vrijkomen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vuur",
+      "url": "https://nl.wiktionary.org/wiki/vuur"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In tiende-eeuwse Nederlandse teksten komt fuir voor. Engelse fire en Duitse Feuer zijn verwante Germaanse vormen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vuur",
+      "url": "https://etymologiebank.nl/trefwoord/vuur1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vuur",
+      "url": "https://nl.wiktionary.org/wiki/vuur"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vuur",
+      "url": "https://etymologiebank.nl/trefwoord/vuur1"
+    }
+  ]
+}

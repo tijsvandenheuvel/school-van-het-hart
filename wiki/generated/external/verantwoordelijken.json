@@ -1,0 +1,43 @@
+{
+  "slug": "verantwoordelijken",
+  "title": "Verantwoordelijken",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Personen die voor een taak instaan en over het resultaat uitleg kunnen geven.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "verantwoordelijk",
+      "url": "https://nl.wiktionary.org/wiki/verantwoordelijk"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Verantwoordelijken is een zelfstandig gebruikt bijvoeglijk naamwoord in het meervoud. Het gaat terug op verantwoorden, een antwoord geven of zich rechtvaardigen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verantwoordelijk",
+      "url": "https://etymologiebank.nl/trefwoord/verantwoordelijk"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "verantwoordelijk",
+      "url": "https://nl.wiktionary.org/wiki/verantwoordelijk"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verantwoordelijk",
+      "url": "https://etymologiebank.nl/trefwoord/verantwoordelijk"
+    }
+  ]
+}

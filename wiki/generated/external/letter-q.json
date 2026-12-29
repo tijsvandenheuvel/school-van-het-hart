@@ -1,0 +1,43 @@
+{
+  "slug": "letter-q",
+  "title": "Q",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Q is de 17e letter van het Nederlandse alfabet. Je schrijft de kleine letter q bijvoorbeeld aan het begin van quiz.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De voorloper van de Q was de Griekse koppa, uit Fenicisch qof. De Romeinen behielden het teken in de combinatie die we nu als qu schrijven.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "Q",
+      "url": "https://en.wikipedia.org/wiki/Q"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "Q",
+      "url": "https://en.wikipedia.org/wiki/Q"
+    }
+  ]
+}

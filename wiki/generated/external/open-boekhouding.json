@@ -1,0 +1,43 @@
+{
+  "slug": "open-boekhouding",
+  "title": "Open boekhouding",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een administratie van inkomsten en uitgaven die de betrokkenen kunnen inzien en controleren.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "boekhouding",
+      "url": "https://nl.wiktionary.org/wiki/boekhouding"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In boekhouding verwijst boek naar de boeken waarin transacties werden genoteerd. Open geeft aan dat die administratie toegankelijk is.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "boek",
+      "url": "https://etymologiebank.nl/trefwoord/boek1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "boekhouding",
+      "url": "https://nl.wiktionary.org/wiki/boekhouding"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "boek",
+      "url": "https://etymologiebank.nl/trefwoord/boek1"
+    }
+  ]
+}

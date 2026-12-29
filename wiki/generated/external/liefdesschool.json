@@ -1,0 +1,43 @@
+{
+  "slug": "liefdesschool",
+  "title": "Liefdesschool",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een figuurlijke naam voor een omgeving waarin mensen leren liefhebben en met elkaar omgaan.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "school",
+      "url": "https://nl.wiktionary.org/wiki/school"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De samenstelling verbindt liefde en school met een tussen-s. Een Middelnederlandse tekst uit de dertiende eeuw sprak al van de school van de minne.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "school",
+      "url": "https://etymologiebank.nl/trefwoord/school1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "school",
+      "url": "https://nl.wiktionary.org/wiki/school"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "school",
+      "url": "https://etymologiebank.nl/trefwoord/school1"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "natuurdomein",
+  "title": "Natuurdomein",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een afgebakend terrein waar bos, water, planten of dieren een belangrijke plaats innemen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "domein",
+      "url": "https://nl.wiktionary.org/wiki/domein"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Domein komt uit Frans domaine, landgoed of bezit. Natuur omschrijft hier het karakter van het terrein.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "domein",
+      "url": "https://etymologiebank.nl/trefwoord/domein"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "domein",
+      "url": "https://nl.wiktionary.org/wiki/domein"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "domein",
+      "url": "https://etymologiebank.nl/trefwoord/domein"
+    }
+  ]
+}

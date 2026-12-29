@@ -1,0 +1,43 @@
+{
+  "slug": "vision-circle",
+  "title": "Vision circle",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een overlegkring waarin deelnemers vooruitkijken naar een volgende gathering en bespreken waar die kan plaatsvinden.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "Vision Council",
+      "url": "https://www.welcomehome.org/rainbow/sites/selection.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Vision is via Frans vision ontleend aan Latijn visio, het zien. Hier gaat het om een toekomstbeeld. In Amerikaanse Rainbow-bronnen heet dit overleg ook Vision Council.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "vision",
+      "url": "https://en.wiktionary.org/wiki/vision"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "Vision Council",
+      "url": "https://www.welcomehome.org/rainbow/sites/selection.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "vision",
+      "url": "https://en.wiktionary.org/wiki/vision"
+    }
+  ]
+}

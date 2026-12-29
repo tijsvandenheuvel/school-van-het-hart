@@ -1,0 +1,43 @@
+{
+  "slug": "openheid",
+  "title": "Openheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De bereidheid om iets te delen of te ontvangen, ook de mate waarin informatie toegankelijk is.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "openheid",
+      "url": "https://nl.wiktionary.org/wiki/openheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het achtervoegsel -heid maakt van open een eigenschap. De ruimtelijke betekenis van open, vrij toegankelijk, is ook op een houding toegepast.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "open",
+      "url": "https://etymologiebank.nl/trefwoord/open"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "openheid",
+      "url": "https://nl.wiktionary.org/wiki/openheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "open",
+      "url": "https://etymologiebank.nl/trefwoord/open"
+    }
+  ]
+}

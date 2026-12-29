@@ -1,0 +1,43 @@
+{
+  "slug": "verdeel-en-heers",
+  "title": "Verdeel en heers",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een manier om overwicht te behouden door te voorkomen dat anderen zich verenigen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "heersen",
+      "url": "https://www.woorden.org/woord/heersen"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De uitdrukking bestaat uit twee gebiedende wijzen. Heersen is ontleend aan Duits herrschen en hangt samen met heer, iemand die macht uitoefent.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "heersen",
+      "url": "https://etymologiebank.nl/trefwoord/heersen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "heersen",
+      "url": "https://www.woorden.org/woord/heersen"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "heersen",
+      "url": "https://etymologiebank.nl/trefwoord/heersen"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "biodiversiteit",
+  "title": "Biodiversiteit",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.257535+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De verscheidenheid aan levende organismen in een gebied.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "biodiversiteit",
+      "url": "https://www.woorden.org/woord/biodiversiteit"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bio- verwijst naar leven. In diversiteit zit divers, via het Frans ontleend in de betekenis verschillend.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "diversiteit",
+      "url": "https://etymologiebank.nl/trefwoord/diversiteit"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "biodiversiteit",
+      "url": "https://www.woorden.org/woord/biodiversiteit"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "diversiteit",
+      "url": "https://etymologiebank.nl/trefwoord/diversiteit"
+    }
+  ]
+}

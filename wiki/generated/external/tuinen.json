@@ -1,0 +1,43 @@
+{
+  "slug": "tuinen",
+  "title": "Tuinen",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Afgebakende stukken grond voor planten, voedselteelt of ontspanning.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "tuin",
+      "url": "https://nl.wiktionary.org/wiki/tuin"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Oudnederlands tūn betekende omheining. De naam van de afscheiding ging later over op de grond die erbinnen lag.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "tuin",
+      "url": "https://etymologiebank.nl/trefwoord/tuin"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "tuin",
+      "url": "https://nl.wiktionary.org/wiki/tuin"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "tuin",
+      "url": "https://etymologiebank.nl/trefwoord/tuin"
+    }
+  ]
+}

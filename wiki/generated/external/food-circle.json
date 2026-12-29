@@ -1,0 +1,43 @@
+{
+  "slug": "food-circle",
+  "title": "Food circle",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Bij een gathering is dit de kring waarin de aanwezigen samen eten of de maaltijd uitdelen.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "Food Circle in Hongarije",
+      "url": "https://www.welcomehome.org/rainbow/events/hungary99-howdy.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In de Engelse combinatie bepaalt food het doel van de circle. Circle gaat via het Frans terug op Latijn circulus, een kleine kring.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "circle",
+      "url": "https://en.wiktionary.org/wiki/circle"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "Food Circle in Hongarije",
+      "url": "https://www.welcomehome.org/rainbow/events/hungary99-howdy.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "circle",
+      "url": "https://en.wiktionary.org/wiki/circle"
+    }
+  ]
+}

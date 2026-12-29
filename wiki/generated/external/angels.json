@@ -1,0 +1,43 @@
+{
+  "slug": "angels",
+  "title": "Angels",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.253865+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Angels is het Engelse meervoud van angel, een engel.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "angel",
+      "url": "https://dictionary.cambridge.org/dictionary/english/angel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Engelse angel gaat via Latijn angelus terug op Grieks angelos, boodschapper.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "angel",
+      "url": "https://en.wiktionary.org/wiki/angel"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "angel",
+      "url": "https://dictionary.cambridge.org/dictionary/english/angel"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "angel",
+      "url": "https://en.wiktionary.org/wiki/angel"
+    }
+  ]
+}

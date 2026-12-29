@@ -1,0 +1,43 @@
+{
+  "slug": "niet-commercieel",
+  "title": "Niet commercieel",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Zonder het maken van winst of het bedrijven van handel als voornaamste doel.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "commercieel",
+      "url": "https://nl.wiktionary.org/wiki/commercieel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Commercieel hoort bij commercie, handel, uit Latijn commercium. Niet- ontkent in deze combinatie het handelskarakter.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "commercie",
+      "url": "https://etymologiebank.nl/trefwoord/commercie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "commercieel",
+      "url": "https://nl.wiktionary.org/wiki/commercieel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "commercie",
+      "url": "https://etymologiebank.nl/trefwoord/commercie"
+    }
+  ]
+}

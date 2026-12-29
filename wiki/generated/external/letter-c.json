@@ -1,0 +1,43 @@
+{
+  "slug": "letter-c",
+  "title": "C",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "C is de 3e letter van het Nederlandse alfabet. Je schrijft de kleine letter c bijvoorbeeld aan het begin van cirkel.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De C en de G hebben dezelfde voorloper, de Griekse gamma. De Etrusken gebruikten een afgeronde vorm voor de k-klank en gaven die door aan de Romeinen.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "C",
+      "url": "https://en.wikipedia.org/wiki/C"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "C",
+      "url": "https://en.wikipedia.org/wiki/C"
+    }
+  ]
+}

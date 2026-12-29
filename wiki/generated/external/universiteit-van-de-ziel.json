@@ -1,0 +1,43 @@
+{
+  "slug": "universiteit-van-de-ziel",
+  "title": "Universiteit van de ziel",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een beeldende naam voor een leeromgeving. Het woord universiteit wordt hier gebruikt voor de studie van het innerlijke leven.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "universiteit",
+      "url": "https://nl.wiktionary.org/wiki/universiteit"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Universiteit is via het Frans ontleend aan Latijn universitas, geheel of gemeenschap. De toevoeging van de ziel geeft hier het onderwerp van studie aan.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "universiteit",
+      "url": "https://etymologiebank.nl/trefwoord/universiteit"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "universiteit",
+      "url": "https://nl.wiktionary.org/wiki/universiteit"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "universiteit",
+      "url": "https://etymologiebank.nl/trefwoord/universiteit"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "individueel-werk",
+  "title": "Individueel werk",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een taak of oefening die iemand zelfstandig uitvoert, ook als het resultaat later met anderen wordt gedeeld.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://nl.wiktionary.org/wiki/werk"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Werk in de betekenis arbeid komt al in het Oudnederlands voor als werc. Individueel preciseert dat één persoon dit werk doet.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://etymologiebank.nl/trefwoord/werk2"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://nl.wiktionary.org/wiki/werk"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "werk",
+      "url": "https://etymologiebank.nl/trefwoord/werk2"
+    }
+  ]
+}

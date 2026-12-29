@@ -1,0 +1,43 @@
+{
+  "slug": "individuele-ontwikkeling",
+  "title": "Individuele ontwikkeling",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De veranderingen in kennis, vaardigheden en gedrag die iemand in de loop van de tijd doormaakt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ontwikkeling",
+      "url": "https://nl.wiktionary.org/wiki/ontwikkeling"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Ontwikkelen betekende ook uit een omhulsel halen of ontvouwen. In de figuurlijke betekenis gaat het om mogelijkheden die gaandeweg zichtbaar worden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ontwikkelen",
+      "url": "https://etymologiebank.nl/trefwoord/ontwikkelen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ontwikkeling",
+      "url": "https://nl.wiktionary.org/wiki/ontwikkeling"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ontwikkelen",
+      "url": "https://etymologiebank.nl/trefwoord/ontwikkelen"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "warriors-of-the-rainbow",
+  "title": "Warriors of the Rainbow",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een Engelse benaming die letterlijk krijgers van de regenboog betekent en ook als boektitel is gebruikt.",
+    "source": {
+      "project": "Google Books",
+      "language": "en",
+      "title": "Warriors of the Rainbow",
+      "url": "https://books.google.com/books/about/Warriors_of_the_Rainbow.html?id=STo5AAAAIAAJ"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Warriors is het meervoud van warrior. Via Anglo-Normandische vormen als werreur gaat dat terug op een woord voor iemand die oorlog voert.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "warrior",
+      "url": "https://en.wiktionary.org/wiki/warrior"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Google Books",
+      "language": "en",
+      "title": "Warriors of the Rainbow",
+      "url": "https://books.google.com/books/about/Warriors_of_the_Rainbow.html?id=STo5AAAAIAAJ"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "warrior",
+      "url": "https://en.wiktionary.org/wiki/warrior"
+    }
+  ]
+}

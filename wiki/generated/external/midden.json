@@ -1,0 +1,43 @@
+{
+  "slug": "midden",
+  "title": "Midden",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het centrale deel van een ruimte, tijdvak of reeks, tussen twee uitersten in.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://nl.wiktionary.org/wiki/midden"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Oudnederlandse mitdon verwees al naar het centrale punt. Midden en het Engelse middle behoren tot dezelfde Germaanse woordfamilie.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://etymologiebank.nl/trefwoord/midden"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://nl.wiktionary.org/wiki/midden"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://etymologiebank.nl/trefwoord/midden"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "kapitalistisch-systeem",
+  "title": "Kapitalistisch systeem",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een economisch stelsel waarin kapitaal, particulier bezit van productiemiddelen en marktwerking een centrale rol spelen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "kapitalisme",
+      "url": "https://nl.wiktionary.org/wiki/kapitalisme"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Kapitalistisch hoort bij kapitalisme. De basis kapitaal gaat terug op Latijn capitalis, bij caput, hoofd. Het woord kon het voornaamste bezit aanduiden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kapitaal",
+      "url": "https://etymologiebank.nl/trefwoord/kapitaal"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "kapitalisme",
+      "url": "https://nl.wiktionary.org/wiki/kapitalisme"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kapitaal",
+      "url": "https://etymologiebank.nl/trefwoord/kapitaal"
+    }
+  ]
+}

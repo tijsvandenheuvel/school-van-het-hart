@@ -1,0 +1,43 @@
+{
+  "slug": "collectieve-fase",
+  "title": "Collectieve fase",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een periode waarin de deelnemers aan een proces samen aan het werk zijn.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "fase",
+      "url": "https://nl.wiktionary.org/wiki/fase"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Fase kwam via het Frans in het Nederlands. Het werd onder meer gebruikt voor de wisselende gedaanten van de maan en later voor een stadium in een ontwikkeling.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "fase",
+      "url": "https://etymologiebank.nl/trefwoord/fase"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "fase",
+      "url": "https://nl.wiktionary.org/wiki/fase"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "fase",
+      "url": "https://etymologiebank.nl/trefwoord/fase"
+    }
+  ]
+}

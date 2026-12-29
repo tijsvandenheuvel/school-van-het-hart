@@ -1,0 +1,43 @@
+{
+  "slug": "zelfdestructieve-gedachtenpatronen",
+  "title": "Zelfdestructieve gedachtenpatronen",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Terugkerende manieren van denken die iemand in zijn eigen handelen of welzijn kunnen ondermijnen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "patroon",
+      "url": "https://nl.wiktionary.org/wiki/patroon"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Patroon betekende in het Middelnederlands onder meer ontwerp of model. Gedachtenpatroon past dat beeld toe op een terugkerende vorm van denken.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "patroon",
+      "url": "https://etymologiebank.nl/trefwoord/patroon3"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "patroon",
+      "url": "https://nl.wiktionary.org/wiki/patroon"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "patroon",
+      "url": "https://etymologiebank.nl/trefwoord/patroon3"
+    }
+  ]
+}

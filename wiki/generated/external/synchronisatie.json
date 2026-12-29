@@ -1,0 +1,43 @@
+{
+  "slug": "synchronisatie",
+  "title": "Synchronisatie",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het in de tijd gelijk laten lopen van verschillende processen, signalen of bewegingen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "synchronisatie",
+      "url": "https://nl.wiktionary.org/wiki/synchronisatie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De basis synchroon bevat Grieks syn, samen, en chronos, tijd. De uitgang -isatie benoemt het proces van gelijk laten lopen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "synchroon",
+      "url": "https://etymologiebank.nl/trefwoord/synchroon"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "synchronisatie",
+      "url": "https://nl.wiktionary.org/wiki/synchronisatie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "synchroon",
+      "url": "https://etymologiebank.nl/trefwoord/synchroon"
+    }
+  ]
+}

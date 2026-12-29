@@ -1,0 +1,43 @@
+{
+  "slug": "letter-s",
+  "title": "S",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "S is de 19e letter van het Nederlandse alfabet. Je schrijft de kleine letter s bijvoorbeeld aan het begin van school.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Griekse sigma gaat terug op het Fenicische sjin. Een westelijke variant van de sigma ontwikkelde zich via het Etruskisch tot de Latijnse S.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "S",
+      "url": "https://en.wikipedia.org/wiki/S"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "S",
+      "url": "https://en.wikipedia.org/wiki/S"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "spel-en-creativiteit",
+  "title": "Spel & creativiteit",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een combinatie van vrij uitproberen en het bedenken of maken van iets nieuws.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "creativiteit",
+      "url": "https://www.woorden.org/woord/creativiteit"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Creativiteit is gevormd bij creatief. De woordfamilie gaat terug op Latijn creare, voortbrengen of scheppen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "creatief",
+      "url": "https://etymologiebank.nl/trefwoord/creatief"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "creativiteit",
+      "url": "https://www.woorden.org/woord/creativiteit"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "creatief",
+      "url": "https://etymologiebank.nl/trefwoord/creatief"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "kennis",
+  "title": "Kennis",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.258214+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Wat iemand weet of door ervaring heeft geleerd.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "kennis",
+      "url": "https://www.woorden.org/woord/kennis"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Middelnederlandse kennesse verwees zowel naar het kennen zelf als naar wat iemand kende.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kennis",
+      "url": "https://etymologiebank.nl/trefwoord/kennis"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "kennis",
+      "url": "https://www.woorden.org/woord/kennis"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kennis",
+      "url": "https://etymologiebank.nl/trefwoord/kennis"
+    }
+  ]
+}

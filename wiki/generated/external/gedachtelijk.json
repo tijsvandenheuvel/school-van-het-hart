@@ -1,0 +1,43 @@
+{
+  "slug": "gedachtelijk",
+  "title": "Gedachtelijk",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Hier gebruikt voor iets dat in gedachten vorm krijgt. De omschrijving sluit aan bij het grondwoord gedachte.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://www.woorden.org/woord/gedachte"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Gedachtelijk is hier te lezen als gedachte met de uitgang -lijk. Gedachte hoort historisch bij denken. De bron documenteert het grondwoord, niet de eerste toepassing van deze afleiding.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://etymologiebank.nl/trefwoord/gedachte"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://www.woorden.org/woord/gedachte"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://etymologiebank.nl/trefwoord/gedachte"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "letter-w",
+  "title": "W",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "W is de 23e letter van het Nederlandse alfabet. Je schrijft de kleine letter w bijvoorbeeld aan het begin van water.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Om een Germaanse w-klank te schrijven, plaatsten schrijvers twee u- of v-tekens naast elkaar. Daaruit ontstond de zelfstandige letter W.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "W",
+      "url": "https://en.wikipedia.org/wiki/W"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "W",
+      "url": "https://en.wikipedia.org/wiki/W"
+    }
+  ]
+}

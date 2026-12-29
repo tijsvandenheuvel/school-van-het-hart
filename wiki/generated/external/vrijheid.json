@@ -1,0 +1,43 @@
+{
+  "slug": "vrijheid",
+  "title": "Vrijheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De mogelijkheid om zelfstandig keuzes te maken en te handelen binnen de grenzen van de situatie.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vrijheid",
+      "url": "https://nl.wiktionary.org/wiki/vrijheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Vrijheid is de eigenschapsnaam bij vrij. In de Oudnederlandse vorm frī lag de betekenis ongebonden al besloten.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrij",
+      "url": "https://etymologiebank.nl/trefwoord/vrij1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vrijheid",
+      "url": "https://nl.wiktionary.org/wiki/vrijheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrij",
+      "url": "https://etymologiebank.nl/trefwoord/vrij1"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "gedachte",
+  "title": "Gedachte",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een idee, voorstelling of overweging die bij iemand opkomt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://www.woorden.org/woord/gedachte"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In tiende-eeuwse teksten is de meervoudsvorm gethâhti te vinden. Gedachte hoort bij denken, net als de verleden tijd dacht.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://etymologiebank.nl/trefwoord/gedachte"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://www.woorden.org/woord/gedachte"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gedachte",
+      "url": "https://etymologiebank.nl/trefwoord/gedachte"
+    }
+  ]
+}

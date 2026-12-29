@@ -1,0 +1,43 @@
+{
+  "slug": "vier-natuurkrachten",
+  "title": "Vier natuurkrachten",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "In deze tekst een beschrijving van de werking van aarde, water, lucht en vuur. In de natuurkunde verwijst dezelfde woordgroep naar een andere indeling.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "natuurkracht",
+      "url": "https://www.woorden.org/woord/natuurkracht"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Natuurkracht is een samenstelling met kracht, in het Oudnederlands kraft, het vermogen iets te doen. Vier geeft het aantal aan binnen de gekozen indeling.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kracht",
+      "url": "https://etymologiebank.nl/trefwoord/kracht"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "natuurkracht",
+      "url": "https://www.woorden.org/woord/natuurkracht"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kracht",
+      "url": "https://etymologiebank.nl/trefwoord/kracht"
+    }
+  ]
+}

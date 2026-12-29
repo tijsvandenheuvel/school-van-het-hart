@@ -1,0 +1,43 @@
+{
+  "slug": "vortex-van-liefde",
+  "title": "Vortex van liefde",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.260977+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het Engelse vortex duidt een wervelende beweging van bijvoorbeeld lucht of water aan.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "vortex",
+      "url": "https://dictionary.cambridge.org/dictionary/english/vortex"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Engels ontleende vortex aan het Latijn. Van liefde hoort bij het beeld van de School.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "vortex",
+      "url": "https://en.wiktionary.org/wiki/vortex"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "vortex",
+      "url": "https://dictionary.cambridge.org/dictionary/english/vortex"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "vortex",
+      "url": "https://en.wiktionary.org/wiki/vortex"
+    }
+  ]
+}

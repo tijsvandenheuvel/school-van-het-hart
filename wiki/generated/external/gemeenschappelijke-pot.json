@@ -1,0 +1,43 @@
+{
+  "slug": "gemeenschappelijke-pot",
+  "title": "Gemeenschappelijke pot",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een gezamenlijke voorraad geld of middelen voor uitgaven van de groep.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "pot",
+      "url": "https://nl.wiktionary.org/wiki/pot"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Pot duidde eerst een vat aan. Via de inhoud van zo’n vat kon ook het geld dat mensen samenleggen de pot gaan heten.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "pot",
+      "url": "https://etymologiebank.nl/trefwoord/pot1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "pot",
+      "url": "https://nl.wiktionary.org/wiki/pot"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "pot",
+      "url": "https://etymologiebank.nl/trefwoord/pot1"
+    }
+  ]
+}

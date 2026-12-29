@@ -1,0 +1,43 @@
+{
+  "slug": "meertje",
+  "title": "Meertje",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een klein meer, een wateroppervlak dat grotendeels door land wordt omgeven.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "meer",
+      "url": "https://nl.wiktionary.org/wiki/meer"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De uitgang -tje verkleint meer in de betekenis waterbekken. Het woord is verwant met Duits Meer, dat gewoonlijk zee betekent.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "meer",
+      "url": "https://etymologiebank.nl/trefwoord/meer1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "meer",
+      "url": "https://nl.wiktionary.org/wiki/meer"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "meer",
+      "url": "https://etymologiebank.nl/trefwoord/meer1"
+    }
+  ]
+}

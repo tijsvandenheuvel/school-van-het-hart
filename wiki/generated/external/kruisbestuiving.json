@@ -1,0 +1,43 @@
+{
+  "slug": "kruisbestuiving",
+  "title": "Kruisbestuiving",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.258517+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Stuifmeel van de ene plant bereikt een bloem van een andere plant van dezelfde soort.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "kruisbestuiving",
+      "url": "https://www.woorden.org/woord/kruisbestuiving"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het woord uit de plantkunde kreeg een figuurlijke betekenis. In de jaren tachtig zijn voorbeelden van die wisselwerking opgetekend.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kruisbestuiving",
+      "url": "https://etymologiebank.nl/trefwoord/kruisbestuiving"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "kruisbestuiving",
+      "url": "https://www.woorden.org/woord/kruisbestuiving"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "kruisbestuiving",
+      "url": "https://etymologiebank.nl/trefwoord/kruisbestuiving"
+    }
+  ]
+}

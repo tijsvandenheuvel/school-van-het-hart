@@ -1,0 +1,43 @@
+{
+  "slug": "woordenschat",
+  "title": "Woordenschat",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het geheel van woorden dat iemand kent of gebruikt, of dat in een taal voorkomt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "woordenschat",
+      "url": "https://www.woorden.org/woord/woordenschat"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Woorden en schat vormen een samenstelling. Oudnederlands skat betekende waardevol bezit. Een verzameling woorden wordt zo voorgesteld als iets kostbaars.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "schat",
+      "url": "https://etymologiebank.nl/trefwoord/schat"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "woordenschat",
+      "url": "https://www.woorden.org/woord/woordenschat"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "schat",
+      "url": "https://etymologiebank.nl/trefwoord/schat"
+    }
+  ]
+}

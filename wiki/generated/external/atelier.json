@@ -1,0 +1,43 @@
+{
+  "slug": "atelier",
+  "title": "Atelier",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Werkruimte van een kunstenaar of ambachtsman, soms ook de groep die daar werkt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "atelier",
+      "url": "https://nl.wiktionary.org/wiki/atelier"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Franse atelier had een voorganger astelier, een stapel hout. De betekenis verschoof naar een plek waar hout en later ook andere materialen werden bewerkt.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "atelier",
+      "url": "https://etymologiebank.nl/trefwoord/atelier"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "atelier",
+      "url": "https://nl.wiktionary.org/wiki/atelier"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "atelier",
+      "url": "https://etymologiebank.nl/trefwoord/atelier"
+    }
+  ]
+}

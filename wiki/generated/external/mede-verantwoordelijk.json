@@ -1,0 +1,43 @@
+{
+  "slug": "mede-verantwoordelijk",
+  "title": "Mede verantwoordelijk",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Samen met anderen verantwoordelijkheid dragen voor een handeling, taak of gevolg.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "medeverantwoordelijk",
+      "url": "https://www.woorden.org/woord/medeverantwoordelijk"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Medeverantwoordelijk wordt aaneengeschreven. Mede- betekent samen met anderen. Verantwoordelijk hoort bij verantwoorden, oorspronkelijk onder meer een antwoord ter verdediging geven.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verantwoordelijk",
+      "url": "https://etymologiebank.nl/trefwoord/verantwoordelijk"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "medeverantwoordelijk",
+      "url": "https://www.woorden.org/woord/medeverantwoordelijk"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verantwoordelijk",
+      "url": "https://etymologiebank.nl/trefwoord/verantwoordelijk"
+    }
+  ]
+}

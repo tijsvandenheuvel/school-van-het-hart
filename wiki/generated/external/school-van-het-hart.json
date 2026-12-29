@@ -1,0 +1,43 @@
+{
+  "slug": "school-van-het-hart",
+  "title": "School van het Hart",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een eigennaam voor een leerplek. School duidt hier op de omgeving waarin mensen met en van elkaar leren.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "school",
+      "url": "https://www.woorden.org/woord/school"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In deze naam is hart figuurlijk gebruikt voor het innerlijk of gevoelsleven. De letterlijke benaming voor het orgaan is al in het Oudnederlands als herta overgeleverd.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://etymologiebank.nl/trefwoord/hart1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "school",
+      "url": "https://www.woorden.org/woord/school"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://etymologiebank.nl/trefwoord/hart1"
+    }
+  ]
+}

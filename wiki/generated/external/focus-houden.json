@@ -1,0 +1,43 @@
+{
+  "slug": "focus-houden",
+  "title": "Focus houden",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De aandacht bij een onderwerp of opdracht houden, ook als andere zaken om aandacht vragen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "focus",
+      "url": "https://nl.wiktionary.org/wiki/focus"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Focus was in het Latijn een haard. Via het optische brandpunt kreeg het woord de figuurlijke betekenis van het punt waarop de aandacht gericht is.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "focus",
+      "url": "https://etymologiebank.nl/trefwoord/focus"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "focus",
+      "url": "https://nl.wiktionary.org/wiki/focus"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "focus",
+      "url": "https://etymologiebank.nl/trefwoord/focus"
+    }
+  ]
+}

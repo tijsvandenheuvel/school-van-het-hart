@@ -1,0 +1,43 @@
+{
+  "slug": "eenheid",
+  "title": "Eenheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.256787+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een geheel waarvan de delen bij elkaar horen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://www.woorden.org/woord/eenheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Een en -heid vormen samen eenheid. Het Middelnederlandse eenheit kon ook eenzaamheid betekenen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://etymologiebank.nl/trefwoord/eenheid"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://www.woorden.org/woord/eenheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "eenheid",
+      "url": "https://etymologiebank.nl/trefwoord/eenheid"
+    }
+  ]
+}

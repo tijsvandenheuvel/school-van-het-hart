@@ -1,0 +1,43 @@
+{
+  "slug": "bereidheid",
+  "title": "Bereidheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.255014+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De wil om aan iets mee te doen of iets op zich te nemen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bereidheid",
+      "url": "https://www.woorden.org/woord/bereidheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bereidheid is gevormd uit bereid en -heid. Bereid hangt samen met het oude werkwoord voor gereedmaken.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bereid",
+      "url": "https://etymologiebank.nl/trefwoord/bereid"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bereidheid",
+      "url": "https://www.woorden.org/woord/bereidheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bereid",
+      "url": "https://etymologiebank.nl/trefwoord/bereid"
+    }
+  ]
+}

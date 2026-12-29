@@ -1,0 +1,43 @@
+{
+  "slug": "inclusiviteit",
+  "title": "Inclusiviteit",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De mate waarin mensen met uiteenlopende achtergronden en mogelijkheden volwaardig kunnen deelnemen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "inclusiviteit",
+      "url": "https://nl.wiktionary.org/wiki/inclusiviteit"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Inclusiviteit is de eigenschapsnaam bij inclusief. Dat woord behoort tot de Latijnse familie van includere, insluiten of omvatten.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "inclusief",
+      "url": "https://etymologiebank.nl/trefwoord/inclusief"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "inclusiviteit",
+      "url": "https://nl.wiktionary.org/wiki/inclusiviteit"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "inclusief",
+      "url": "https://etymologiebank.nl/trefwoord/inclusief"
+    }
+  ]
+}

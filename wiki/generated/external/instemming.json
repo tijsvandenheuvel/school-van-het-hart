@@ -1,0 +1,43 @@
+{
+  "slug": "instemming",
+  "title": "Instemming",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een uiting van goedkeuring of het aanvaarden van een voorstel.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "instemming",
+      "url": "https://nl.wiktionary.org/wiki/instemming"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Instemming is afgeleid van instemmen. Stem, vroeger ook stemme, kon zowel de menselijke stem als een uitgebrachte keuze aanduiden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "stem",
+      "url": "https://etymologiebank.nl/trefwoord/stem"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "instemming",
+      "url": "https://nl.wiktionary.org/wiki/instemming"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "stem",
+      "url": "https://etymologiebank.nl/trefwoord/stem"
+    }
+  ]
+}

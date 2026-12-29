@@ -1,0 +1,43 @@
+{
+  "slug": "taalelementen",
+  "title": "Taalelementen",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Afzonderlijke bouwstenen van een taal, bijvoorbeeld klanken, woorddelen en woorden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "element",
+      "url": "https://nl.wiktionary.org/wiki/element"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De taalkundige betekenis sluit aan bij een oude betekenis van Latijn elementum. Dat woord kon al een letter van het alfabet aanduiden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "element",
+      "url": "https://etymologiebank.nl/trefwoord/element"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "element",
+      "url": "https://nl.wiktionary.org/wiki/element"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "element",
+      "url": "https://etymologiebank.nl/trefwoord/element"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "piramide",
+  "title": "Piramide",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.259621+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ruimtelijke vorm met een grondvlak en driehoekige zijvlakken die in een top samenkomen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "piramide",
+      "url": "https://www.woorden.org/woord/piramide"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Grieken gebruikten het woord puramis voor de Egyptische piramide. De verdere oorsprong is onzeker.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "piramide",
+      "url": "https://etymologiebank.nl/trefwoord/piramide"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "piramide",
+      "url": "https://www.woorden.org/woord/piramide"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "piramide",
+      "url": "https://etymologiebank.nl/trefwoord/piramide"
+    }
+  ]
+}

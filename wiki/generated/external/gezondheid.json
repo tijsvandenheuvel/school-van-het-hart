@@ -1,0 +1,43 @@
+{
+  "slug": "gezondheid",
+  "title": "Gezondheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De toestand van iemands lichamelijk en geestelijk welbevinden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "gezondheid",
+      "url": "https://nl.wiktionary.org/wiki/gezondheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het achtervoegsel -heid maakt van gezond een naam voor een toestand. Gezond kon vroeger ook ongedeerd of ongeschonden betekenen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gezond",
+      "url": "https://etymologiebank.nl/trefwoord/gezond"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "gezondheid",
+      "url": "https://nl.wiktionary.org/wiki/gezondheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gezond",
+      "url": "https://etymologiebank.nl/trefwoord/gezond"
+    }
+  ]
+}

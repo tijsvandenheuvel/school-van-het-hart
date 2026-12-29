@@ -1,0 +1,43 @@
+{
+  "slug": "hartsdialoog",
+  "title": "Hartsdialoog",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een gesprek waarin deelnemers vertellen wat hen persoonlijk raakt en aandachtig naar elkaar luisteren.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "dialoog",
+      "url": "https://nl.wiktionary.org/wiki/dialoog"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Harts- verbindt hart met dialoog. Dialoog gaat via Latijn dialogus terug op Grieks dialogos, gesprek. Het Griekse dia betekent hier door of over en weer.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "dialoog",
+      "url": "https://etymologiebank.nl/trefwoord/dialoog"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "dialoog",
+      "url": "https://nl.wiktionary.org/wiki/dialoog"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "dialoog",
+      "url": "https://etymologiebank.nl/trefwoord/dialoog"
+    }
+  ]
+}

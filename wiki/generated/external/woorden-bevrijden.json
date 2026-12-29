@@ -1,0 +1,43 @@
+{
+  "slug": "woorden-bevrijden",
+  "title": "Woorden bevrijden",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een beeld voor het losmaken van woorden uit vaste interpretaties die een gesprek in de weg zitten.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bevrijden",
+      "url": "https://www.woorden.org/woord/bevrijden"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bevrijden is gevormd bij vrij. In het Middelnederlands kon bevriën iemand onder meer de vrijheid geven om een ambacht uit te oefenen. Hier wordt de handeling op woorden toegepast.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bevrijden",
+      "url": "https://etymologiebank.nl/trefwoord/bevrijden"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "bevrijden",
+      "url": "https://www.woorden.org/woord/bevrijden"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bevrijden",
+      "url": "https://etymologiebank.nl/trefwoord/bevrijden"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "collectief-trauma",
+  "title": "Collectief trauma",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ingrijpende ervaring waarvan de gevolgen doorwerken in het gedeelde leven en de herinneringen van een groep.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://nl.wiktionary.org/wiki/trauma"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Griekse trauma betekende wond. De betekenis verschoof van lichamelijk letsel naar psychische verwonding. Collectief geeft de schaal van de ervaring aan.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://etymologiebank.nl/trefwoord/trauma"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://nl.wiktionary.org/wiki/trauma"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "trauma",
+      "url": "https://etymologiebank.nl/trefwoord/trauma"
+    }
+  ]
+}

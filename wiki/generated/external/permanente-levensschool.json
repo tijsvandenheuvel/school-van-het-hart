@@ -1,0 +1,43 @@
+{
+  "slug": "permanente-levensschool",
+  "title": "Permanente levensschool",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een blijvende plek voor ervaringsgericht leren die ook tussen afzonderlijke bijeenkomsten beschikbaar blijft.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "permanent",
+      "url": "https://nl.wiktionary.org/wiki/permanent"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Permanent komt via Frans permanent van Latijn permanens, blijvend. Het bijvoeglijk naamwoord zegt hier iets over de duur van de school.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "permanent",
+      "url": "https://etymologiebank.nl/trefwoord/permanent"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "permanent",
+      "url": "https://nl.wiktionary.org/wiki/permanent"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "permanent",
+      "url": "https://etymologiebank.nl/trefwoord/permanent"
+    }
+  ]
+}

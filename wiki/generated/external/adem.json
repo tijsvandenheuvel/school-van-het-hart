@@ -1,0 +1,43 @@
+{
+  "slug": "adem",
+  "title": "Adem",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De lucht die bij het ademen de longen in en uit gaat.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "adem",
+      "url": "https://nl.wiktionary.org/wiki/adem"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In de dertiende eeuw schreef men al adem. Daarnaast ontstond de vorm asem, die je nog hoort in buiten adem of buiten asem.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "adem",
+      "url": "https://etymologiebank.nl/trefwoord/adem"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "adem",
+      "url": "https://nl.wiktionary.org/wiki/adem"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "adem",
+      "url": "https://etymologiebank.nl/trefwoord/adem"
+    }
+  ]
+}

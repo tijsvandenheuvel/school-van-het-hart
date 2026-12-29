@@ -1,0 +1,43 @@
+{
+  "slug": "troebel",
+  "title": "Troebel",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Ondoorzichtig door zwevende deeltjes, of figuurlijk moeilijk te doorzien.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "troebel",
+      "url": "https://nl.wiktionary.org/wiki/troebel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Nederlands ontleende het woord aan Oudfrans trouble, onzuiver of verward. De volgorde van de medeklinkers varieerde in oudere vormen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "troebel",
+      "url": "https://etymologiebank.nl/trefwoord/troebel"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "troebel",
+      "url": "https://nl.wiktionary.org/wiki/troebel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "troebel",
+      "url": "https://etymologiebank.nl/trefwoord/troebel"
+    }
+  ]
+}

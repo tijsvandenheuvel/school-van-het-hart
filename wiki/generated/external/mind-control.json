@@ -1,0 +1,43 @@
+{
+  "slug": "mind-control",
+  "title": "Mind control",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een Engelse verzamelnaam voor pogingen om de gedachten en overtuigingen van iemand sterk te sturen. Hersenspoeling is een vergaande vorm daarvan.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "brainwashing",
+      "url": "https://dictionary.cambridge.org/dictionary/english/brainwashing"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Mind komt van Oudengels mynd of gemynd, onder meer herinnering en gedachte. In mind control benoemt het wat iemand probeert te beheersen.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "mind",
+      "url": "https://en.wiktionary.org/wiki/mind"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "brainwashing",
+      "url": "https://dictionary.cambridge.org/dictionary/english/brainwashing"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "mind",
+      "url": "https://en.wiktionary.org/wiki/mind"
+    }
+  ]
+}

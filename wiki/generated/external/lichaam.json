@@ -1,0 +1,43 @@
+{
+  "slug": "lichaam",
+  "title": "Lichaam",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.257155+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het fysieke geheel van een mens of dier.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "lichaam",
+      "url": "https://www.woorden.org/woord/lichaam"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Oudnederlandse vorm lichamo kon zowel het lijf als de romp aanduiden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "lichaam",
+      "url": "https://etymologiebank.nl/trefwoord/lichaam"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "lichaam",
+      "url": "https://www.woorden.org/woord/lichaam"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "lichaam",
+      "url": "https://etymologiebank.nl/trefwoord/lichaam"
+    }
+  ]
+}

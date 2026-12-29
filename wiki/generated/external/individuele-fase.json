@@ -1,0 +1,43 @@
+{
+  "slug": "individuele-fase",
+  "title": "Individuele fase",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een afgebakende periode waarin de deelnemers ieder afzonderlijk aan een vraag werken.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "individueel",
+      "url": "https://nl.wiktionary.org/wiki/individueel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het woord fase kwam via Frans phase in het Nederlands. De oudere astronomische betekenis, een gedaante van een hemellichaam, werd uitgebreid tot een stadium in een proces.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "fase",
+      "url": "https://etymologiebank.nl/trefwoord/fase"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "individueel",
+      "url": "https://nl.wiktionary.org/wiki/individueel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "fase",
+      "url": "https://etymologiebank.nl/trefwoord/fase"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "beweeglijk",
+  "title": "Beweeglijk",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Wie of wat gemakkelijk beweegt, van houding verandert of zich snel verplaatst.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "beweeglijk",
+      "url": "https://nl.wiktionary.org/wiki/beweeglijk"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Beweeglijk bestaat uit de stam van bewegen en -lijk. Het Middelnederlandse beweghen kon al betekenen dat iets in beweging werd gebracht.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewegen",
+      "url": "https://etymologiebank.nl/trefwoord/bewegen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "beweeglijk",
+      "url": "https://nl.wiktionary.org/wiki/beweeglijk"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewegen",
+      "url": "https://etymologiebank.nl/trefwoord/bewegen"
+    }
+  ]
+}

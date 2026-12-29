@@ -1,0 +1,43 @@
+{
+  "slug": "verbondenheid",
+  "title": "Verbondenheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het gevoel bij iemand, een groep of een plaats te horen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "verbondenheid",
+      "url": "https://www.woorden.org/woord/verbondenheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Verbondenheid is gevormd uit verbonden en -heid. Verbonden is het voltooid deelwoord van verbinden, uit de familie van binden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "binden",
+      "url": "https://etymologiebank.nl/trefwoord/binden"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "verbondenheid",
+      "url": "https://www.woorden.org/woord/verbondenheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "binden",
+      "url": "https://etymologiebank.nl/trefwoord/binden"
+    }
+  ]
+}

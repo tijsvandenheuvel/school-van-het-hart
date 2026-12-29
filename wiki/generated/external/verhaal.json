@@ -1,0 +1,43 @@
+{
+  "slug": "verhaal",
+  "title": "Verhaal",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een samenhangende weergave van gebeurtenissen die werkelijk gebeurd of verzonnen kunnen zijn.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "verhaal",
+      "url": "https://www.woorden.org/woord/verhaal"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Verhaal hoort bij verhalen. Het Middelnederlands kende voor dat werkwoord onder meer de betekenis nazeggen. Later werd vertellen een gewone betekenis.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verhaal",
+      "url": "https://etymologiebank.nl/trefwoord/verhaal"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "verhaal",
+      "url": "https://www.woorden.org/woord/verhaal"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verhaal",
+      "url": "https://etymologiebank.nl/trefwoord/verhaal"
+    }
+  ]
+}

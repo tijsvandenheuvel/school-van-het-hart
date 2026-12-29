@@ -1,0 +1,43 @@
+{
+  "slug": "geometrisch-taalgebruik",
+  "title": "Geometrisch taalgebruik",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een manier van uitleggen waarbij vormen, hoeken en lijnen helpen om betekenis zichtbaar te maken.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "geometrie",
+      "url": "https://nl.wiktionary.org/wiki/geometrie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Geometrie kwam via Frans en Latijn uit het Grieks. De delen verwijzen naar aarde en meten, oorspronkelijk dus landmeting.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "geometrie",
+      "url": "https://etymologiebank.nl/trefwoord/geometrie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "geometrie",
+      "url": "https://nl.wiktionary.org/wiki/geometrie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "geometrie",
+      "url": "https://etymologiebank.nl/trefwoord/geometrie"
+    }
+  ]
+}

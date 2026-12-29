@@ -1,0 +1,43 @@
+{
+  "slug": "letter-h",
+  "title": "H",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "H is de 8e letter van het Nederlandse alfabet. Je schrijft de kleine letter h bijvoorbeeld aan het begin van hart.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In vroege Griekse alfabetten kon het teken H een h-klank weergeven. Die functie bleef in het Latijn bewaard, terwijl het teken in het klassieke Grieks een klinker werd.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "H",
+      "url": "https://en.wikipedia.org/wiki/H"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "H",
+      "url": "https://en.wikipedia.org/wiki/H"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "letter-o",
+  "title": "O",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "O is de 15e letter van het Nederlandse alfabet. Je schrijft de kleine letter o bijvoorbeeld aan het begin van openheid.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Grieken gebruikten het ronde Fenicische teken ajin voor een klinker. Hun omikron gaf de Latijnse O haar vorm.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "O",
+      "url": "https://en.wikipedia.org/wiki/O"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "O",
+      "url": "https://en.wikipedia.org/wiki/O"
+    }
+  ]
+}

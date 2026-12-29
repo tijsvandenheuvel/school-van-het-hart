@@ -1,0 +1,43 @@
+{
+  "slug": "mentale-gevangenis",
+  "title": "Mentale gevangenis",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een beeld voor gedachten of overtuigingen die iemand het gevoel geven geen andere keuze te hebben.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "gevangenis",
+      "url": "https://nl.wiktionary.org/wiki/gevangenis"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Gevangenis hoort bij gevangen en vangen. De uitdrukking verplaatst het beeld van een afgebakende verblijfsplaats naar het denken.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gevangenis",
+      "url": "https://etymologiebank.nl/trefwoord/gevangenis"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "gevangenis",
+      "url": "https://nl.wiktionary.org/wiki/gevangenis"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gevangenis",
+      "url": "https://etymologiebank.nl/trefwoord/gevangenis"
+    }
+  ]
+}

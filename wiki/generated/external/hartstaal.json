@@ -1,0 +1,43 @@
+{
+  "slug": "hartstaal",
+  "title": "Hartstaal",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een persoonlijke manier van spreken waarin gevoelens en verlangens rechtstreeks tot uitdrukking komen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://nl.wiktionary.org/wiki/hart"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In hartstaal is hart het beeld voor het gevoelsleven. De Oudnederlandse vorm herta benoemde al het lichamelijke hart.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://etymologiebank.nl/trefwoord/hart1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://nl.wiktionary.org/wiki/hart"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://etymologiebank.nl/trefwoord/hart1"
+    }
+  ]
+}

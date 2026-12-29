@@ -1,0 +1,43 @@
+{
+  "slug": "informatie-doorstroming",
+  "title": "Informatie doorstroming",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De manier waarop gegevens of berichten van de ene persoon of afdeling bij de andere terechtkomen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "informatie",
+      "url": "https://nl.wiktionary.org/wiki/informatie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De gebruikelijke spelling is informatiedoorstroming. Informatie gaat terug op Latijn informatio. Doorstroming gebruikt het beeld van een vloeistof die zich verplaatst.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "informatie",
+      "url": "https://etymologiebank.nl/trefwoord/informatie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "informatie",
+      "url": "https://nl.wiktionary.org/wiki/informatie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "informatie",
+      "url": "https://etymologiebank.nl/trefwoord/informatie"
+    }
+  ]
+}

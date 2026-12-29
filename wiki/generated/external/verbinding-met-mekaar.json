@@ -1,0 +1,43 @@
+{
+  "slug": "verbinding-met-mekaar",
+  "title": "Verbinding met mekaar",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Wederzijds contact waarbij mensen zich op elkaar betrokken voelen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "elkaar",
+      "url": "https://www.woorden.org/woord/elkaar"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Mekaar is via malkaar ontstaan uit malkander. Doordat de klemtoon op de tweede lettergreep lag, verzwakte de eerste. Elkaar ontwikkelde zich op een vergelijkbare manier uit elkander.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "elkaar",
+      "url": "https://etymologiebank.nl/trefwoord/elkaar"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "elkaar",
+      "url": "https://www.woorden.org/woord/elkaar"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "elkaar",
+      "url": "https://etymologiebank.nl/trefwoord/elkaar"
+    }
+  ]
+}

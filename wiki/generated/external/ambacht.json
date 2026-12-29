@@ -1,0 +1,43 @@
+{
+  "slug": "ambacht",
+  "title": "Ambacht",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een vak waarin iemand met aangeleerde vaardigheden en vaak met handgereedschap iets maakt of herstelt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "ambacht",
+      "url": "https://www.woorden.org/woord/ambacht"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Ambacht is een vroege ontlening aan het Keltisch. In oude Nederlandse teksten betekende het dienst of betrekking. Later kwam het vak zelf centraal te staan.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ambacht",
+      "url": "https://etymologiebank.nl/trefwoord/ambacht"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "ambacht",
+      "url": "https://www.woorden.org/woord/ambacht"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ambacht",
+      "url": "https://etymologiebank.nl/trefwoord/ambacht"
+    }
+  ]
+}

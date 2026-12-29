@@ -1,0 +1,43 @@
+{
+  "slug": "bestuurders",
+  "title": "Bestuurders",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Mensen die leiding geven aan een organisatie of een voertuig besturen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bestuurder",
+      "url": "https://nl.wiktionary.org/wiki/bestuurder"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bestuurder is gevormd uit besturen en -der. Het werkwoord hangt samen met sturen, dat zowel richting geven als leidinggeven kan uitdrukken.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bestuur",
+      "url": "https://etymologiebank.nl/trefwoord/bestuur"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bestuurder",
+      "url": "https://nl.wiktionary.org/wiki/bestuurder"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bestuur",
+      "url": "https://etymologiebank.nl/trefwoord/bestuur"
+    }
+  ]
+}

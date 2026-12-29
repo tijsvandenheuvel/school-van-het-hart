@@ -1,0 +1,43 @@
+{
+  "slug": "paradijs",
+  "title": "Paradijs",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ideale verblijfplaats, in religieuze verhalen ook de tuin waarin de eerste mensen leefden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "paradijs",
+      "url": "https://nl.wiktionary.org/wiki/paradijs"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Via Latijn en Grieks gaat het woord terug op een Iraanse benaming voor een omheinde tuin. Het beeld van de tuin bleef in de latere betekenis bewaard.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "paradijs",
+      "url": "https://etymologiebank.nl/trefwoord/paradijs1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "paradijs",
+      "url": "https://nl.wiktionary.org/wiki/paradijs"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "paradijs",
+      "url": "https://etymologiebank.nl/trefwoord/paradijs1"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "letter-t",
+  "title": "T",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "T is de 20e letter van het Nederlandse alfabet. Je schrijft de kleine letter t bijvoorbeeld aan het begin van taal.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Griekse tau volgde op het Fenicische taw. Via het Etruskische alfabet bereikte de vorm met een dwarsbalk bovenaan het Latijn.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "T",
+      "url": "https://en.wikipedia.org/wiki/T"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "T",
+      "url": "https://en.wikipedia.org/wiki/T"
+    }
+  ]
+}

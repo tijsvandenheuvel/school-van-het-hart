@@ -1,0 +1,43 @@
+{
+  "slug": "wereldvrede",
+  "title": "Wereldvrede",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een toestand waarin de volkeren of staten van de wereld in vrede met elkaar leven.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "wereldvrede",
+      "url": "https://www.woorden.org/woord/wereldvrede"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Wereld bepaalt de reikwijdte van vrede. Dat laatste woord is al als fritho bekend in het Oudnederlands.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrede",
+      "url": "https://etymologiebank.nl/trefwoord/vrede"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "wereldvrede",
+      "url": "https://www.woorden.org/woord/wereldvrede"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrede",
+      "url": "https://etymologiebank.nl/trefwoord/vrede"
+    }
+  ]
+}

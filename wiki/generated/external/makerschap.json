@@ -1,0 +1,43 @@
+{
+  "slug": "makerschap",
+  "title": "Makerschap",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De rol of hoedanigheid van iemand die een werk tot stand brengt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "maker",
+      "url": "https://nl.wiktionary.org/wiki/maker"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Van maken komt maker, degene die iets maakt. De uitgang -schap vormt vervolgens een woord voor de rol of hoedanigheid van die persoon.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "maken",
+      "url": "https://etymologiebank.nl/trefwoord/maken"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "maker",
+      "url": "https://nl.wiktionary.org/wiki/maker"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "maken",
+      "url": "https://etymologiebank.nl/trefwoord/maken"
+    }
+  ]
+}

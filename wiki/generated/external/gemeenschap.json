@@ -1,0 +1,43 @@
+{
+  "slug": "gemeenschap",
+  "title": "Gemeenschap",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een groep mensen met iets gemeenschappelijks, bijvoorbeeld een woonplaats, geschiedenis of overtuiging.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "gemeenschap",
+      "url": "https://nl.wiktionary.org/wiki/gemeenschap"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In Middelnederlands ghemeenscap herken je gemeen in de oudere betekenis gezamenlijk en het achtervoegsel -schap.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gemeenschap",
+      "url": "https://etymologiebank.nl/trefwoord/gemeenschap"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "gemeenschap",
+      "url": "https://nl.wiktionary.org/wiki/gemeenschap"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gemeenschap",
+      "url": "https://etymologiebank.nl/trefwoord/gemeenschap"
+    }
+  ]
+}

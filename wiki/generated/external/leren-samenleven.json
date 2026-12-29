@@ -1,0 +1,43 @@
+{
+  "slug": "leren-samenleven",
+  "title": "Leren samenleven",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Oefenen hoe je met andere mensen het dagelijks leven deelt en rekening houdt met verschillen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "samenleven",
+      "url": "https://nl.wiktionary.org/wiki/samenleven"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Samenleven bestaat uit samen en leven. Oudnederlands saman betekende al in elkaars gezelschap. Leren voegt daar het idee van oefening aan toe.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "samen",
+      "url": "https://etymologiebank.nl/trefwoord/samen1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "samenleven",
+      "url": "https://nl.wiktionary.org/wiki/samenleven"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "samen",
+      "url": "https://etymologiebank.nl/trefwoord/samen1"
+    }
+  ]
+}

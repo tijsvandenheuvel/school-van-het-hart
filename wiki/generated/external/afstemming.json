@@ -1,0 +1,43 @@
+{
+  "slug": "afstemming",
+  "title": "Afstemming",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het op elkaar laten aansluiten van klanken, plannen of werkzaamheden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "stemmen",
+      "url": "https://nl.wiktionary.org/wiki/stemmen"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De vorm is afstemmen met het achtervoegsel -ing. In de stam herken je stem, al in het Oudnederlands stimma of stemma.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "stem",
+      "url": "https://etymologiebank.nl/trefwoord/stem"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "stemmen",
+      "url": "https://nl.wiktionary.org/wiki/stemmen"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "stem",
+      "url": "https://etymologiebank.nl/trefwoord/stem"
+    }
+  ]
+}

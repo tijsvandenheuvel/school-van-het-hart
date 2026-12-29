@@ -1,0 +1,43 @@
+{
+  "slug": "food-forests",
+  "title": "Food forests",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Voedselbossen zijn ontworpen beplantingen met verschillende lagen bomen, struiken en andere gewassen die voedsel opleveren.",
+    "source": {
+      "project": "Agroforestry Research Trust",
+      "language": "en",
+      "title": "Forest Gardening",
+      "url": "https://www.agroforestry.co.uk/about-agroforestry/forest-gardening/"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Food forests is het meervoud van food forest. Het tweede deel kwam via Oudfrans forest in het Engels en verwijst naar het bos als voorbeeld voor de aanleg.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "forest",
+      "url": "https://en.wiktionary.org/wiki/forest"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Agroforestry Research Trust",
+      "language": "en",
+      "title": "Forest Gardening",
+      "url": "https://www.agroforestry.co.uk/about-agroforestry/forest-gardening/"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "forest",
+      "url": "https://en.wiktionary.org/wiki/forest"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "herstel",
+  "title": "Herstel",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De terugkeer naar een eerdere of betere toestand, bijvoorbeeld na beschadiging, ziekte of verlies.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "herstel",
+      "url": "https://www.woorden.org/woord/herstel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Herstel hoort bij herstellen. In de zestiende eeuw kon dat letterlijk opnieuw neerzetten betekenen. Het voorvoegsel her- wijst op herhaling.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "herstellen",
+      "url": "https://etymologiebank.nl/trefwoord/herstellen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "herstel",
+      "url": "https://www.woorden.org/woord/herstel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "herstellen",
+      "url": "https://etymologiebank.nl/trefwoord/herstellen"
+    }
+  ]
+}

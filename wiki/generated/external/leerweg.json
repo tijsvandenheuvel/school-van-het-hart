@@ -1,0 +1,43 @@
+{
+  "slug": "leerweg",
+  "title": "Leerweg",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De route waarlangs iemand kennis en vaardigheden verwerft, soms ook een vast traject in het onderwijs.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "weg",
+      "url": "https://nl.wiktionary.org/wiki/weg"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De samenstelling gebruikt weg als beeld voor een ontwikkeling in de tijd. Het oude Germaanse woord voor een begaanbare route is verwant met Engels way.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "weg",
+      "url": "https://etymologiebank.nl/trefwoord/weg1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "weg",
+      "url": "https://nl.wiktionary.org/wiki/weg"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "weg",
+      "url": "https://etymologiebank.nl/trefwoord/weg1"
+    }
+  ]
+}

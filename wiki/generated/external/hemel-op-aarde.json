@@ -1,0 +1,43 @@
+{
+  "slug": "hemel-op-aarde",
+  "title": "Hemel op aarde",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een uitdrukking voor een plek of toestand waarin het leven uitzonderlijk aangenaam is.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "hemel",
+      "url": "https://nl.wiktionary.org/wiki/hemel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Hemel benoemde het zichtbare uitspansel en kreeg ook een religieuze betekenis. De uitdrukking plaatst het geluk van die hemelse wereld hier op aarde.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hemel",
+      "url": "https://etymologiebank.nl/trefwoord/hemel1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "hemel",
+      "url": "https://nl.wiktionary.org/wiki/hemel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hemel",
+      "url": "https://etymologiebank.nl/trefwoord/hemel1"
+    }
+  ]
+}

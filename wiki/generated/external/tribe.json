@@ -1,0 +1,43 @@
+{
+  "slug": "tribe",
+  "title": "Tribe",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Engels voor stam. In informeel taalgebruik kan het ook slaan op mensen bij wie iemand zich thuis voelt.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "tribe",
+      "url": "https://dictionary.cambridge.org/dictionary/english/tribe"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Engelse tribe kwam via Oudfrans tribu uit Latijn tribus, een indeling van de Romeinse bevolking.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "tribe",
+      "url": "https://en.wiktionary.org/wiki/tribe"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "tribe",
+      "url": "https://dictionary.cambridge.org/dictionary/english/tribe"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "tribe",
+      "url": "https://en.wiktionary.org/wiki/tribe"
+    }
+  ]
+}

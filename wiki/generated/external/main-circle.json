@@ -1,0 +1,43 @@
+{
+  "slug": "main-circle",
+  "title": "Main circle",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De centrale open plek op een gathering waar de deelnemers als grote groep kunnen samenkomen.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In main circle betekent main voornaamste. Het Engelse woord ontwikkelde zich uit vormen die met kracht en overwicht te maken hadden.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "main",
+      "url": "https://en.wiktionary.org/wiki/main"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "main",
+      "url": "https://en.wiktionary.org/wiki/main"
+    }
+  ]
+}

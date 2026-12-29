@@ -1,0 +1,43 @@
+{
+  "slug": "rainbow-family",
+  "title": "Rainbow Family",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De benaming waarmee mensen rond de Rainbow Gatherings zich als een ruimere familie aanduiden.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In de naam staat family voor een zelfgekozen verwantschap. Het Engelse woord gaat terug op Latijn familia, het huishouden.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "family",
+      "url": "https://en.wiktionary.org/wiki/family"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "family",
+      "url": "https://en.wiktionary.org/wiki/family"
+    }
+  ]
+}

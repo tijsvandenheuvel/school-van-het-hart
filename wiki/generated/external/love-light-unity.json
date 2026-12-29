@@ -1,0 +1,43 @@
+{
+  "slug": "love-light-unity",
+  "title": "Love Light Unity",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een Engelse reeks van drie idealen die je kan vertalen als liefde, licht en eenheid.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "unity",
+      "url": "https://dictionary.cambridge.org/dictionary/english/unity"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Unity kwam via Frans unité van Latijn unitas, bij unus, één. Het is het derde zelfstandig naamwoord in deze Engelse leus.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "unity",
+      "url": "https://en.wiktionary.org/wiki/unity"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "unity",
+      "url": "https://dictionary.cambridge.org/dictionary/english/unity"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "unity",
+      "url": "https://en.wiktionary.org/wiki/unity"
+    }
+  ]
+}

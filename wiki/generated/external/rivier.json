@@ -1,0 +1,43 @@
+{
+  "slug": "rivier",
+  "title": "Rivier",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een natuurlijke waterloop die water afvoert naar een andere rivier, een meer of de zee.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "rivier",
+      "url": "https://nl.wiktionary.org/wiki/rivier"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Nederlandse woord komt van Oudfrans riviere. De achterliggende Latijnse woordfamilie rond ripa verwees naar de oever.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "rivier",
+      "url": "https://etymologiebank.nl/trefwoord/rivier"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "rivier",
+      "url": "https://nl.wiktionary.org/wiki/rivier"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "rivier",
+      "url": "https://etymologiebank.nl/trefwoord/rivier"
+    }
+  ]
+}

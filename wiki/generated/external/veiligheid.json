@@ -1,0 +1,43 @@
+{
+  "slug": "veiligheid",
+  "title": "Veiligheid",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een toestand waarin mensen of zaken beschermd zijn tegen gevaar of schade.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "veiligheid",
+      "url": "https://nl.wiktionary.org/wiki/veiligheid"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Veiligheid is gevormd met -heid bij veilig. In Middelnederlands veilich is de betekenis beschermd al herkenbaar.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "veilig",
+      "url": "https://etymologiebank.nl/trefwoord/veilig"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "veiligheid",
+      "url": "https://nl.wiktionary.org/wiki/veiligheid"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "veilig",
+      "url": "https://etymologiebank.nl/trefwoord/veilig"
+    }
+  ]
+}

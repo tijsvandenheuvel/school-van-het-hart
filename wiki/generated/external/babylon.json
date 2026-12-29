@@ -1,0 +1,43 @@
+{
+  "slug": "babylon",
+  "title": "Babylon",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De naam van een oude stad die ook gebruikt wordt als beeld voor een rumoerige of overdadige samenleving.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "Babylon",
+      "url": "https://www.woorden.org/woord/Babylon"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De naam kwam via het Griekse Babylōn en Latijnse Babylon in Europese talen terecht. Daarachter ligt de veel oudere Babylonische stadsnaam Bābili.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "Babylon",
+      "url": "https://en.wiktionary.org/wiki/Babylon"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "Babylon",
+      "url": "https://www.woorden.org/woord/Babylon"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "Babylon",
+      "url": "https://en.wiktionary.org/wiki/Babylon"
+    }
+  ]
+}

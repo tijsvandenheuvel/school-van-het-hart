@@ -1,0 +1,43 @@
+{
+  "slug": "wereld-van-het-hart",
+  "title": "Wereld van het hart",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een beeldende benaming voor een samenleving waarin zorg en betrokkenheid richting geven aan het handelen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://nl.wiktionary.org/wiki/wereld"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Hart is hier een beeld voor de innerlijke beleving. Het woord voor het lichaamsdeel, Oudnederlands herta, kreeg ook betekenissen rond gevoel en moed.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://etymologiebank.nl/trefwoord/hart1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://nl.wiktionary.org/wiki/wereld"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "hart",
+      "url": "https://etymologiebank.nl/trefwoord/hart1"
+    }
+  ]
+}

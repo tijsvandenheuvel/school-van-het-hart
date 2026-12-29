@@ -1,0 +1,43 @@
+{
+  "slug": "rainbow-gatherings",
+  "title": "Rainbow Gatherings",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Tijdelijke bijeenkomsten in de natuur waarbij deelnemers zelf bijdragen aan de organisatie en de gemeenschappelijke voorzieningen.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "A Rainbow Guide",
+      "url": "https://welcomehome.org/rainbow/info/rainbow.guide.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Gathering gaat terug op Oudengels gaderung, samenkomst. Rainbow fungeert hier als naam van de beweging en de slot-s maakt het meervoud.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "gathering",
+      "url": "https://en.wiktionary.org/wiki/gathering"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "A Rainbow Guide",
+      "url": "https://welcomehome.org/rainbow/info/rainbow.guide.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "gathering",
+      "url": "https://en.wiktionary.org/wiki/gathering"
+    }
+  ]
+}

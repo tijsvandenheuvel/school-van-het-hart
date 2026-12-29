@@ -1,0 +1,43 @@
+{
+  "slug": "letter-a",
+  "title": "A",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "A is de 1e letter van het Nederlandse alfabet. Je schrijft de kleine letter a bijvoorbeeld aan het begin van adem.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Griekse alfa gaat terug op het Fenicische teken alef. De Romeinen namen een vroege Griekse lettervorm over via het Etruskische schrift.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "A",
+      "url": "https://en.wikipedia.org/wiki/A"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "A",
+      "url": "https://en.wikipedia.org/wiki/A"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "slachtoffer",
+  "title": "Slachtoffer",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.258859+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Iemand die schade of leed ondervindt door wat er gebeurt.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "slachtoffer",
+      "url": "https://www.woorden.org/woord/slachtoffer"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het woord verwees eerst naar een dier dat voor een offer werd geslacht. Later ging het ook mensen aanduiden die door onheil getroffen werden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "slachtoffer",
+      "url": "https://etymologiebank.nl/trefwoord/slachtoffer"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "slachtoffer",
+      "url": "https://www.woorden.org/woord/slachtoffer"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "slachtoffer",
+      "url": "https://etymologiebank.nl/trefwoord/slachtoffer"
+    }
+  ]
+}

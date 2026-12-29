@@ -1,0 +1,43 @@
+{
+  "slug": "archetypisch-taalgebruik",
+  "title": "Archetypisch taalgebruik",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Taal die een herkenbaar oerbeeld oproept, zoals de reis van een held of de terugkeer naar huis.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "archetype",
+      "url": "https://nl.wiktionary.org/wiki/archetype"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Archetypisch hoort bij archetype. Via Latijn archetypus gaat dat terug op Grieks archetypos, een oorspronkelijk voorbeeld of model.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "archetype",
+      "url": "https://etymologiebank.nl/trefwoord/archetype"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "archetype",
+      "url": "https://nl.wiktionary.org/wiki/archetype"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "archetype",
+      "url": "https://etymologiebank.nl/trefwoord/archetype"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "gedeeld-midden",
+  "title": "Gedeeld midden",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een punt of onderwerp waarop meerdere deelnemers hun aandacht richten.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://nl.wiktionary.org/wiki/midden"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Midden is al in het Oudnederlands als mitdon aangetroffen. Gedeeld is het voltooid deelwoord van delen en geeft het middelpunt een sociale betekenis.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://etymologiebank.nl/trefwoord/midden"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://nl.wiktionary.org/wiki/midden"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "midden",
+      "url": "https://etymologiebank.nl/trefwoord/midden"
+    }
+  ]
+}

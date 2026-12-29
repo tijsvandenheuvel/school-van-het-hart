@@ -1,0 +1,43 @@
+{
+  "slug": "voedsel",
+  "title": "Voedsel",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Wat mensen of dieren tot zich nemen om te leven en te groeien.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "voedsel",
+      "url": "https://www.woorden.org/woord/voedsel"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Voedsel bevat de stam van voeden en de uitgang -sel. Middelnederlands voeden betekende zowel te eten geven als grootbrengen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "voedsel",
+      "url": "https://etymologiebank.nl/trefwoord/voedsel"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "voedsel",
+      "url": "https://www.woorden.org/woord/voedsel"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "voedsel",
+      "url": "https://etymologiebank.nl/trefwoord/voedsel"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "nieuwe-wereld",
+  "title": "Nieuwe wereld",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Hier een beoogde andere samenleving. Dezelfde woorden kunnen in een historische geografische context Amerika aanduiden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://nl.wiktionary.org/wiki/wereld"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Oudnederlands werolt kon zowel wereld als tijdperk betekenen. In deze uitdrukking gaat het om een verandering in de manier waarop mensen samenleven.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://etymologiebank.nl/trefwoord/wereld"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://nl.wiktionary.org/wiki/wereld"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://etymologiebank.nl/trefwoord/wereld"
+    }
+  ]
+}

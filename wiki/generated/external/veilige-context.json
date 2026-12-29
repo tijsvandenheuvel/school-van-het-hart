@@ -1,0 +1,43 @@
+{
+  "slug": "veilige-context",
+  "title": "Veilige context",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Omstandigheden waarin mensen zich voldoende beschermd weten om deel te nemen, vragen te stellen of een grens aan te geven.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "context",
+      "url": "https://www.woorden.org/woord/context"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Context gaat terug op Latijn contextus, bij contexere, samenweven. Het beeld van verweven delen verklaart de betekenis samenhang.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "context",
+      "url": "https://etymologiebank.nl/trefwoord/context"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "context",
+      "url": "https://www.woorden.org/woord/context"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "context",
+      "url": "https://etymologiebank.nl/trefwoord/context"
+    }
+  ]
+}

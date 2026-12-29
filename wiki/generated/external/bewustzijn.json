@@ -1,0 +1,43 @@
+{
+  "slug": "bewustzijn",
+  "title": "Bewustzijn",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het vermogen om gewaar te worden wat er in jezelf en je omgeving gebeurt.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bewustzijn",
+      "url": "https://nl.wiktionary.org/wiki/bewustzijn"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bewust en zijn vormen samen een zelfstandig naamwoord. Bewust kwam uit het Duits en hangt historisch samen met weten.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewustzijn",
+      "url": "https://etymologiebank.nl/trefwoord/bewustzijn"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bewustzijn",
+      "url": "https://nl.wiktionary.org/wiki/bewustzijn"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewustzijn",
+      "url": "https://etymologiebank.nl/trefwoord/bewustzijn"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "babylonische-spraakverwarring",
+  "title": "Babylonische spraakverwarring",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een situatie waarin zoveel verschillende talen of interpretaties door elkaar lopen dat mensen elkaar amper begrijpen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "spraakverwarring",
+      "url": "https://nl.wiktionary.org/wiki/spraakverwarring"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De uitdrukking verwijst naar het verhaal van de toren van Babel. Het uiteenvallen van de gemeenschappelijke taal werd een beeld voor wederzijds onbegrip.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spraakverwarring",
+      "url": "https://etymologiebank.nl/trefwoord/spraakverwarring"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "spraakverwarring",
+      "url": "https://nl.wiktionary.org/wiki/spraakverwarring"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "spraakverwarring",
+      "url": "https://etymologiebank.nl/trefwoord/spraakverwarring"
+    }
+  ]
+}

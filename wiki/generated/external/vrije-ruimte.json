@@ -1,0 +1,43 @@
+{
+  "slug": "vrije-ruimte",
+  "title": "Vrije ruimte",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Beschikbare plaats of tijd die nog geen vaste invulling heeft, ook speelruimte om zelfstandig te handelen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ruimte",
+      "url": "https://nl.wiktionary.org/wiki/ruimte"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Ruimte komt van ruim en de uitgang -te. Vrije voegt toe dat die ruimte nog niet bezet of vastgelegd is.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ruimte",
+      "url": "https://etymologiebank.nl/trefwoord/ruimte"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "ruimte",
+      "url": "https://nl.wiktionary.org/wiki/ruimte"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ruimte",
+      "url": "https://etymologiebank.nl/trefwoord/ruimte"
+    }
+  ]
+}

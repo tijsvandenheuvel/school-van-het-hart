@@ -1,0 +1,43 @@
+{
+  "slug": "water",
+  "title": "Water",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De vloeistof die in rivieren, meren en zeeën voorkomt en waarvan de moleculen uit waterstof en zuurstof bestaan.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "water",
+      "url": "https://www.woorden.org/woord/water"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Oudnederlands kende watar. Nederlands water en Engels water komen voort uit dezelfde Germaanse woordfamilie.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "water",
+      "url": "https://etymologiebank.nl/trefwoord/water"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "water",
+      "url": "https://www.woorden.org/woord/water"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "water",
+      "url": "https://etymologiebank.nl/trefwoord/water"
+    }
+  ]
+}

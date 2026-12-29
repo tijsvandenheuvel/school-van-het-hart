@@ -1,0 +1,43 @@
+{
+  "slug": "ambachtelijk",
+  "title": "Ambachtelijk",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Op de manier van een vakman of vakvrouw gemaakt, vaak met handwerk en traditionele technieken.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "ambachtelijk",
+      "url": "https://www.woorden.org/woord/ambachtelijk"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het achtervoegsel -elijk vormt een bijvoeglijk naamwoord bij ambacht. Dat Keltische leenwoord betekende in het Oudnederlands dienst of betrekking en kreeg later de betekenis beroep of vak.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ambacht",
+      "url": "https://etymologiebank.nl/trefwoord/ambacht"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "ambachtelijk",
+      "url": "https://www.woorden.org/woord/ambachtelijk"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ambacht",
+      "url": "https://etymologiebank.nl/trefwoord/ambacht"
+    }
+  ]
+}

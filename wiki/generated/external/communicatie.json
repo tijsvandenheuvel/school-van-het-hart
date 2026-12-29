@@ -1,0 +1,43 @@
+{
+  "slug": "communicatie",
+  "title": "Communicatie",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De uitwisseling van boodschappen met woorden, gebaren, beelden of andere tekens.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "communicatie",
+      "url": "https://nl.wiktionary.org/wiki/communicatie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Via Frans communication gaat het woord terug op Latijn communicatio, bij communicare, iets gemeenschappelijk maken of meedelen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "communicatie",
+      "url": "https://etymologiebank.nl/trefwoord/communicatie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "communicatie",
+      "url": "https://nl.wiktionary.org/wiki/communicatie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "communicatie",
+      "url": "https://etymologiebank.nl/trefwoord/communicatie"
+    }
+  ]
+}

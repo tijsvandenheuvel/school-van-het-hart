@@ -1,0 +1,43 @@
+{
+  "slug": "samen-runnen",
+  "title": "Samen runnen",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een activiteit of organisatie gezamenlijk leiden en draaiende houden.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "runnen",
+      "url": "https://www.woorden.org/woord/runnen"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Runnen is het Engelse werkwoord run in de betekenis leiden, met de Nederlandse werkwoordsuitgang -en. Samen benoemt de gedeelde uitvoering.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "runnen",
+      "url": "https://nl.wiktionary.org/wiki/runnen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "runnen",
+      "url": "https://www.woorden.org/woord/runnen"
+    },
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "runnen",
+      "url": "https://nl.wiktionary.org/wiki/runnen"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "letter-z",
+  "title": "Z",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Z is de 26e letter van het Nederlandse alfabet. Je schrijft de kleine letter z bijvoorbeeld aan het begin van zelfbestuur.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Een vroege Z verdween uit het Latijnse alfabet. De Romeinen namen de Griekse zèta later opnieuw op voor leenwoorden en plaatsten haar achteraan.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "Z",
+      "url": "https://en.wikipedia.org/wiki/Z"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "Z",
+      "url": "https://en.wikipedia.org/wiki/Z"
+    }
+  ]
+}

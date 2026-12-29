@@ -1,0 +1,43 @@
+{
+  "slug": "filter",
+  "title": "Filter",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.260417+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een hulpmiddel dat een deel tegenhoudt en een ander deel doorlaat.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "filter",
+      "url": "https://www.woorden.org/woord/filter"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Vóór filter kende men in het Nederlands de Latijnse benaming filtrum voor een zeefdoek.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "filter",
+      "url": "https://etymologiebank.nl/trefwoord/filter"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "filter",
+      "url": "https://www.woorden.org/woord/filter"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "filter",
+      "url": "https://etymologiebank.nl/trefwoord/filter"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "eendracht",
+  "title": "Eendracht",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Eensgezindheid die mensen in staat stelt samen op te treden.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "eendracht",
+      "url": "https://www.woorden.org/woord/eendracht"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Middelnederlandse êendracht is mogelijk uit eendrachtig ontstaan. In de huidige vorm herkennen we een en dracht.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "eendracht",
+      "url": "https://en.wiktionary.org/wiki/eendracht"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "eendracht",
+      "url": "https://www.woorden.org/woord/eendracht"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "eendracht",
+      "url": "https://en.wiktionary.org/wiki/eendracht"
+    }
+  ]
+}

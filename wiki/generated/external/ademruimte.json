@@ -1,0 +1,43 @@
+{
+  "slug": "ademruimte",
+  "title": "Ademruimte",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Ruimte om vrij te ademen, ook figuurlijk een onderbreking van drukte of zorgen.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "ademruimte",
+      "url": "https://www.woorden.org/woord/ademruimte"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Adem en ruimte vormen één woord. Ruimte is gevormd bij ruim, zoals diepte bij diep. Het tweede deel duidt een beschikbare plaats aan.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ruimte",
+      "url": "https://etymologiebank.nl/trefwoord/ruimte"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "ademruimte",
+      "url": "https://www.woorden.org/woord/ademruimte"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "ruimte",
+      "url": "https://etymologiebank.nl/trefwoord/ruimte"
+    }
+  ]
+}

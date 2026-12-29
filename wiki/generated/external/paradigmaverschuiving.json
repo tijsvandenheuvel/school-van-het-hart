@@ -1,0 +1,43 @@
+{
+  "slug": "paradigmaverschuiving",
+  "title": "Paradigmaverschuiving",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een ingrijpende verandering in het kader waarbinnen mensen problemen waarnemen en verklaren.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "paradigma",
+      "url": "https://nl.wiktionary.org/wiki/paradigma"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Paradigma stamt via Latijn paradigma uit Grieks paradeigma, voorbeeld of model. Verschuiving maakt van het model iets dat kan veranderen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "paradigma",
+      "url": "https://etymologiebank.nl/trefwoord/paradigma"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "paradigma",
+      "url": "https://nl.wiktionary.org/wiki/paradigma"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "paradigma",
+      "url": "https://etymologiebank.nl/trefwoord/paradigma"
+    }
+  ]
+}

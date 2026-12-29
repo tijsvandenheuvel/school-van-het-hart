@@ -1,0 +1,43 @@
+{
+  "slug": "taalbewust-nederlands",
+  "title": "Taalbewust Nederlands",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Nederlands waarbij iemand bewust let op de betekenis, vorm en uitwerking van de gekozen woorden.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "taalgebruik",
+      "url": "https://www.woorden.org/woord/taalgebruik"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Taalbewust verbindt taal met bewust. Bewust werd uit het Duits overgenomen en hoort historisch bij weten. Nederlands benoemt hier de taal waarin dat gebeurt.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewust",
+      "url": "https://etymologiebank.nl/trefwoord/bewust"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "taalgebruik",
+      "url": "https://www.woorden.org/woord/taalgebruik"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bewust",
+      "url": "https://etymologiebank.nl/trefwoord/bewust"
+    }
+  ]
+}

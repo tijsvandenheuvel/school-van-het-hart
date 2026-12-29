@@ -1,0 +1,43 @@
+{
+  "slug": "bron",
+  "title": "Bron",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een plek waar water uit de grond komt. Ook het beginpunt van informatie of kennis heet een bron.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bron",
+      "url": "https://nl.wiktionary.org/wiki/bron"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In het Oudnederlands komen brunnon en de vorm burne voor. Borne leeft voort in plaatsnamen en is verwant met bron.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bron",
+      "url": "https://etymologiebank.nl/trefwoord/bron"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bron",
+      "url": "https://nl.wiktionary.org/wiki/bron"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bron",
+      "url": "https://etymologiebank.nl/trefwoord/bron"
+    }
+  ]
+}

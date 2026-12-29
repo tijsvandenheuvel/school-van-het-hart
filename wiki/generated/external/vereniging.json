@@ -1,0 +1,43 @@
+{
+  "slug": "vereniging",
+  "title": "Vereniging",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het samengaan van personen of delen, of een organisatie waarin leden een gemeenschappelijk doel nastreven.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vereniging",
+      "url": "https://nl.wiktionary.org/wiki/vereniging"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het werkwoord verenigen is gevormd bij enig en één. Middelnederlands verenighen kon één worden betekenen. De uitgang -ing benoemt zowel het proces als het resultaat.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verenigen",
+      "url": "https://etymologiebank.nl/trefwoord/verenigen"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "vereniging",
+      "url": "https://nl.wiktionary.org/wiki/vereniging"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "verenigen",
+      "url": "https://etymologiebank.nl/trefwoord/verenigen"
+    }
+  ]
+}

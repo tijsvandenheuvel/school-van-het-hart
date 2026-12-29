@@ -1,0 +1,43 @@
+{
+  "slug": "open-lucht",
+  "title": "Open lucht",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De ruimte buiten gebouwen, onder de vrije hemel.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "openlucht",
+      "url": "https://www.woorden.org/woord/openlucht"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Openlucht wordt in de uitdrukking in de openlucht aaneengeschreven. Lucht heeft hier de oude betekenis van de hemel of atmosfeer boven ons.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "lucht",
+      "url": "https://etymologiebank.nl/trefwoord/lucht1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "openlucht",
+      "url": "https://www.woorden.org/woord/openlucht"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "lucht",
+      "url": "https://etymologiebank.nl/trefwoord/lucht1"
+    }
+  ]
+}

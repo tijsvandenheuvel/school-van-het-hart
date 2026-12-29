@@ -1,0 +1,43 @@
+{
+  "slug": "main-fire",
+  "title": "Main Fire",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het centrale kampvuur op het terrein, doorgaans op de plek waar de grote kring samenkomt.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Fire gaat terug op Oudengels fȳr en is verwant met Nederlands vuur. Main onderscheidt dit vuur van de kleinere vuren op het terrein.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "fire",
+      "url": "https://en.wiktionary.org/wiki/fire"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "fire",
+      "url": "https://en.wiktionary.org/wiki/fire"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "woorden",
+  "title": "Woorden",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Het meervoud van woord, een taaleenheid die zelfstandig betekenis of een grammaticale functie kan hebben.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "woord",
+      "url": "https://www.woorden.org/woord/woord"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Oudnederlands wort kon een uiting aanduiden. De moderne meervoudsvorm woorden laat de d horen die aan het einde van woord als t klinkt.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "woord",
+      "url": "https://etymologiebank.nl/trefwoord/woord1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "woord",
+      "url": "https://www.woorden.org/woord/woord"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "woord",
+      "url": "https://etymologiebank.nl/trefwoord/woord1"
+    }
+  ]
+}

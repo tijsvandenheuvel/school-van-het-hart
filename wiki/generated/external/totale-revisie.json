@@ -1,0 +1,43 @@
+{
+  "slug": "totale-revisie",
+  "title": "Totale revisie",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T12:17:10.251549+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een revisie is een grondige controle of herziening.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "revisie",
+      "url": "https://www.woorden.org/woord/revisie"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In de zestiende eeuw werd revisie al gebruikt voor het opnieuw bekijken van een rechterlijke beslissing.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "revisie",
+      "url": "https://etymologiebank.nl/trefwoord/revisie"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "revisie",
+      "url": "https://www.woorden.org/woord/revisie"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "revisie",
+      "url": "https://etymologiebank.nl/trefwoord/revisie"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "letter-b",
+  "title": "B",
+  "indexType": "letter",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "B is de 2e letter van het Nederlandse alfabet. Je schrijft de kleine letter b bijvoorbeeld aan het begin van bron.",
+    "source": {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Uit het Fenicische bet ontstond de Griekse bèta. Via een westelijke Griekse vorm en het Etruskisch kwam de B in het Latijnse alfabet.",
+    "source": {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "B",
+      "url": "https://en.wikipedia.org/wiki/B"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Onze Taal",
+      "language": "nl",
+      "title": "Het Latijnse alfabet",
+      "url": "https://onzetaal.nl/educatie/ik-zit-op-de/basisschool/taalrecords-waar-je-mond-van-openvalt/het-langste-en-kortste-alfabet"
+    },
+    {
+      "project": "Wikipedia",
+      "language": "en",
+      "title": "B",
+      "url": "https://en.wikipedia.org/wiki/B"
+    }
+  ]
+}

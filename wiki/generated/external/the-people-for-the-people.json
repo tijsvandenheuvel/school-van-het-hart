@@ -1,0 +1,43 @@
+{
+  "slug": "the-people-for-the-people",
+  "title": "The people for the people",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een Engelse formulering voor een initiatief dat door de betrokken mensen wordt gedragen en hun ook ten goede komt.",
+    "source": {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "people",
+      "url": "https://dictionary.cambridge.org/dictionary/english/people"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "People is via het Frans terug te voeren op Latijn populus, volk. In de uitdrukking benoemt hetzelfde woord eerst de handelende groep en daarna de begunstigden.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "people",
+      "url": "https://en.wiktionary.org/wiki/people"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Cambridge Dictionary",
+      "language": "en",
+      "title": "people",
+      "url": "https://dictionary.cambridge.org/dictionary/english/people"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "people",
+      "url": "https://en.wiktionary.org/wiki/people"
+    }
+  ]
+}

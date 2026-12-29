@@ -1,0 +1,43 @@
+{
+  "slug": "veilige-bedding",
+  "title": "Veilige bedding",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een beeld voor omstandigheden die voldoende steun en houvast bieden om iets persoonlijks te delen.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bedding",
+      "url": "https://nl.wiktionary.org/wiki/bedding"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Bedding is verwant met bed. Het woord kan de ondergrond van een waterloop aanduiden. In de figuurlijke uitdrukking staat die dragende vorm voor steun.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bedding",
+      "url": "https://etymologiebank.nl/trefwoord/bedding"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "bedding",
+      "url": "https://nl.wiktionary.org/wiki/bedding"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "bedding",
+      "url": "https://etymologiebank.nl/trefwoord/bedding"
+    }
+  ]
+}

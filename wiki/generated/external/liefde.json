@@ -1,0 +1,43 @@
+{
+  "slug": "liefde",
+  "title": "Liefde",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Sterke genegenheid voor een persoon of een diepe betrokkenheid bij iets wat je waardeert.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "liefde",
+      "url": "https://nl.wiktionary.org/wiki/liefde"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Middelnederlandse lieuede betekende al genegenheid. In liefde herken je het bijvoeglijk naamwoord lief met een oude uitgang voor een eigenschap.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "liefde",
+      "url": "https://etymologiebank.nl/trefwoord/liefde"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "liefde",
+      "url": "https://nl.wiktionary.org/wiki/liefde"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "liefde",
+      "url": "https://etymologiebank.nl/trefwoord/liefde"
+    }
+  ]
+}

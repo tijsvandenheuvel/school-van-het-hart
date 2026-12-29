@@ -1,0 +1,43 @@
+{
+  "slug": "consensus",
+  "title": "Consensus",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Overeenstemming binnen een groep over een voorstel of een opvatting.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "consensus",
+      "url": "https://nl.wiktionary.org/wiki/consensus"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het Latijnse consensus hoort bij consentire, samen aanvoelen of overeenstemmen. Het Engels speelde een rol bij de verspreiding van het woord in het Nederlands.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "consensus",
+      "url": "https://etymologiebank.nl/trefwoord/consensus"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "consensus",
+      "url": "https://nl.wiktionary.org/wiki/consensus"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "consensus",
+      "url": "https://etymologiebank.nl/trefwoord/consensus"
+    }
+  ]
+}

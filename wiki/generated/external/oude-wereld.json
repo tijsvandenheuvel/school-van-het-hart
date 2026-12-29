@@ -1,0 +1,43 @@
+{
+  "slug": "oude-wereld",
+  "title": "Oude wereld",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "In deze context de bestaande samenleving en haar overgeleverde gewoonten. De uitdrukking heeft daarnaast een geografische betekenis.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://nl.wiktionary.org/wiki/wereld"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het oudere werolt kon ook een tijdperk aanduiden. Oud verwijst hier naar een manier van leven die men uit een eerdere periode heeft meegekregen.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://etymologiebank.nl/trefwoord/wereld"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://nl.wiktionary.org/wiki/wereld"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "wereld",
+      "url": "https://etymologiebank.nl/trefwoord/wereld"
+    }
+  ]
+}

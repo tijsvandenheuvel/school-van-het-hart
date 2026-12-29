@@ -1,0 +1,43 @@
+{
+  "slug": "shanti-senna",
+  "title": "Shanti Senna",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Binnen de Rainbow een oproep om bij een moeilijk moment te komen helpen en de benaming voor gezamenlijke conflictopvang.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "Shanti Sena",
+      "url": "https://www.welcomehome.org/rainbow/tech/shantisena/"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De gebruikelijke spelling is Shanti Sena. De woorden betekenen samen vredesleger. Die naam is ook bekend uit de Indiase vredesbeweging. Dat bewijst geen rechtstreekse overdracht naar de Rainbow.",
+    "source": {
+      "project": "Vinoba Bhave",
+      "language": "en",
+      "title": "The Need of a Shanti Sena",
+      "url": "https://www.mkgandhi.org/vinoba/nv.php"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "Shanti Sena",
+      "url": "https://www.welcomehome.org/rainbow/tech/shantisena/"
+    },
+    {
+      "project": "Vinoba Bhave",
+      "language": "en",
+      "title": "The Need of a Shanti Sena",
+      "url": "https://www.mkgandhi.org/vinoba/nv.php"
+    }
+  ]
+}

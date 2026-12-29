@@ -1,0 +1,43 @@
+{
+  "slug": "drinkwater",
+  "title": "Drinkwater",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Water dat geschikt is voor menselijke consumptie.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "drinkwater",
+      "url": "https://nl.wiktionary.org/wiki/drinkwater"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De werkwoordstam drink- vertelt waarvoor het water dient. Het Germaanse werkwoord drinken heeft verwanten in onder meer Duits trinken en Engels drink.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "drinken",
+      "url": "https://etymologiebank.nl/trefwoord/drinken"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "drinkwater",
+      "url": "https://nl.wiktionary.org/wiki/drinkwater"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "drinken",
+      "url": "https://etymologiebank.nl/trefwoord/drinken"
+    }
+  ]
+}

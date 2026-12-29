@@ -1,0 +1,43 @@
+{
+  "slug": "aarde",
+  "title": "Aarde",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De planeet waarop wij leven. Met een kleine letter kan aarde ook de grond onder onze voeten aanduiden.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "aarde",
+      "url": "https://nl.wiktionary.org/wiki/aarde"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "In het Oudnederlands stond ertha al voor de aarde. Het Engelse earth en Duitse Erde zijn verwante woorden.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "aarde",
+      "url": "https://etymologiebank.nl/trefwoord/aarde1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "aarde",
+      "url": "https://nl.wiktionary.org/wiki/aarde"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "aarde",
+      "url": "https://etymologiebank.nl/trefwoord/aarde1"
+    }
+  ]
+}

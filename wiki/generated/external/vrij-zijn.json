@@ -1,0 +1,43 @@
+{
+  "slug": "vrij-zijn",
+  "title": "Vrij zijn",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Zelf kunnen handelen of kiezen zonder een bepaalde verplichting of belemmering.",
+    "source": {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "vrij",
+      "url": "https://www.woorden.org/woord/vrij"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Vrij gaat terug op Oudnederlands frī, ongebonden. Met het werkwoord zijn vormt het een uitdrukking voor een toestand.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrij",
+      "url": "https://etymologiebank.nl/trefwoord/vrij1"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Woorden.org",
+      "language": "nl",
+      "title": "vrij",
+      "url": "https://www.woorden.org/woord/vrij"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "vrij",
+      "url": "https://etymologiebank.nl/trefwoord/vrij1"
+    }
+  ]
+}

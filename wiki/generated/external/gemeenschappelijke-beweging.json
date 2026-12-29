@@ -1,0 +1,43 @@
+{
+  "slug": "gemeenschappelijke-beweging",
+  "title": "Gemeenschappelijke beweging",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Mensen of groepen zetten zich in dezelfde richting in voor een verandering.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "beweging",
+      "url": "https://nl.wiktionary.org/wiki/beweging"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Gemeenschappelijk hoort bij gemeenschap. Daarin heeft gemeen nog de betekenis van iets dat men met anderen deelt.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gemeenschap",
+      "url": "https://etymologiebank.nl/trefwoord/gemeenschap"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "beweging",
+      "url": "https://nl.wiktionary.org/wiki/beweging"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "gemeenschap",
+      "url": "https://etymologiebank.nl/trefwoord/gemeenschap"
+    }
+  ]
+}

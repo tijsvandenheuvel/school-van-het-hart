@@ -1,0 +1,43 @@
+{
+  "slug": "gedeelde-grond",
+  "title": "Gedeelde grond",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "Een terrein dat meerdere mensen gebruiken, of figuurlijk een uitgangspunt dat zij gemeen hebben.",
+    "source": {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://nl.wiktionary.org/wiki/grond"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "Het oude woord grond kon zowel het aardoppervlak als een basis aanduiden. De figuurlijke toepassing bouwt voort op het beeld van iets waarop je staat.",
+    "source": {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://etymologiebank.nl/trefwoord/grond"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "WikiWoordenboek",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://nl.wiktionary.org/wiki/grond"
+    },
+    {
+      "project": "Etymologiebank",
+      "language": "nl",
+      "title": "grond",
+      "url": "https://etymologiebank.nl/trefwoord/grond"
+    }
+  ]
+}

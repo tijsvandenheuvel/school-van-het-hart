@@ -1,0 +1,43 @@
+{
+  "slug": "seedcamp",
+  "title": "Seedcamp",
+  "indexType": "word",
+  "generatedAt": "2026-12-28T11:38:48.068862+00:00",
+  "curated": true,
+  "status": "ready",
+  "intro": {
+    "label": "Internetverklaring",
+    "text": "De voorbereidingsperiode van een gathering waarin een eerste groep onder meer water, keukens en ontmoetingsplekken organiseert.",
+    "source": {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    }
+  },
+  "etymology": {
+    "label": "Etymologie",
+    "text": "De Rainbow-handleiding schrijft Seed Camp in twee woorden. Seed betekent zaad. Het beeld is dat uit het kleine eerste kamp de grotere bijeenkomst groeit.",
+    "source": {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "seed",
+      "url": "https://en.wiktionary.org/wiki/seed"
+    }
+  },
+  "fallbackNote": "",
+  "sources": [
+    {
+      "project": "Rainbow Family",
+      "language": "en",
+      "title": "The Mini-Manual",
+      "url": "https://www.welcomehome.org/rainbow/info/mini-manual.html"
+    },
+    {
+      "project": "Wiktionary",
+      "language": "en",
+      "title": "seed",
+      "url": "https://en.wiktionary.org/wiki/seed"
+    }
+  ]
+}
